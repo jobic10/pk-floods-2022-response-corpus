@@ -152,4 +152,1007 @@ violence, including sexual violence and exploitation.
 The humanitarian community in Pakistan, including the United Nations and international and national
 NGOs, are supporting the Government of Pakistan in the humanitarian response operation. In early
 August, the humanitarian community facilitated a “Rapid Needs Assessment” in 10 worst affected
-districts of Balochistan. However, in later weeks, continued rain affected more areas, spe
+districts of Balochistan. However, in later weeks, continued rain affected more areas, specifically in
+southern Punjab, KP and Sindh. Considering the widespread impact of the floods on all four provinces of
+the country, the Humanitarian Country Team (HCT) supported a rapid needs assessment in the
+remaining three provinces of KP, Punjab and Sindh. The “Multi-Sector Rapid Needs Assessment
+(MSRNA)” was designed and conducted under the leadership of Provincial Disaster Management
+Authorities and with the technical support of National Disaster Management Authority and
+Humanitarian Country Team. The Assessment Working Group (AWG) took lead in drafting the concept
+note, designing the tools and methodology, data management, analysis and drafting the report.
+Provincial Disaster Management Authorities with the help of UN Provincial Program Teams (UN PPT),
+Pakistan Humanitarian Forum (PHF) and National Humanitarian Network (NHN) facilitated the
+
+1
+ NDMA Daily Situation Report no 100 Dated 21st Sep 2022 (www.ndma.gov.pk)
+
+ 5
+mobilisation of required human and physical resources, facilitated trainings of enumerators and
+supported data collection in the field 2.
+
+ 1.1. Scope and objectives of assessment
+The Multi-Sectoral Rapid Needs Assessment (MSRNA) aimed to identify the key humanitarian impacts of
+the 2022 floods and pressing priority needs in order to plan humanitarian response. Specific objectives
+of the assessment were:
+
+ 1. To identify the scale, extent and humanitarian impacts of the 2022 floods;
+ 2. To understand the current situation of floods-affected communities, including access to basic
+ services and key protection issues;
+ 3. To identify the gaps in the provision of humanitarian assistance;
+ 4. To identify the key priority needs of the affected population for short to medium-term response
+ planning and to ascertain the severity of needs of different affected areas.
+
+The assessment aimed to promote a shared understanding of the humanitarian situation and support
+evidence-based response planning. The objective is not only to help the humanitarian community in
+revising the response plan but also to support the Government in planning and designing their activities.
+
+2
+ Complete list of participating organizations is given in annex.
+
+ 6
+2. Methodology
+The methodology of the assessment was devised by the Assessment Working Group (AWG) with the
+support of respective PDMAs. Considering the time-critical need for information, a rapid methodology
+was adopted. Details of the methodology and process are outlined below.
+
+ 2.1. Data collection methodology
+Considering the rapid nature of the assessments, it was agreed to conduct a community-level
+assessment using key informant interviews. Within selected villages, separate interviews with male and
+female key informants were carried out. Experience from previous assessments including recent
+assessments in Balochistan suggested conducting community interviews, in which multiple key
+informants participate in one interview. In this way, more accurate information can be collected.
+Information from key informant interviews were combined with a direct observation of enumerators.
+For that purpose, some direct observation questions have been included in the KI interview.
+
+ 2.2. Sampling
+The Provincial Disaster Management Authorities (PDMAs) identified the districts to be assessed based
+on initial estimates of damages, vulnerabilities and displacement/temporary relocation. A list of affected
+villages along with the population per village was used as a sampling frame. The lists of affected villages
+were prepared with the help of relevant district/provincial authorities. The sample size was determined
+using the standard sample size determination formula at the district level with 90 per cent confidence
+level. Villages were selected randomly out of the list of the affected villages. In KP, enumeration teams
+covered 100 per cent of the affected notified villages in ten identified districts of MSRNA. Within each
+selected village, at least two interviews were conducted with male and female key informants. The
+following criterion was used to select key informants:
+
+ • Must be living in the community permanently
+ for at least three years
+ • Should have good knowledge of issues and
+ problems faced by the community at the time
+ of disaster
+ • Should be identified by members of the
+ community as their key informant
+ • Should have a special task in the community
+ that enables him/her to liaise with most
+ community members in routine life (i.e.
+ malik/chief, teacher, doctor/health
+ worker/midwife (dai), member of the village
+ council, member of community group,
+ representative of NGO or philanthropist, etc.)
+ • If any minority groups are present in the
+ community, some representatives of that
+ group should be included.
+
+In addition to gender disaggregated data collection,
+additional interviews were conducted with minorities Interview with female key informants in Dera Ghazi Khan
+
+ 7
+to record their specific concerns. Similarly, specific interviews with disabled people were also
+conducted.
+
+ 2.3. Data collection tools
+The key informant data collection tool developed for Balochistan Rapid Needs Assessment was used as a
+starting point. Considering the limitations of the key informant assessment methodology, the tool
+captured community-level indicators with some broad questions on household-level effects. The
+questionnaire contained one question to be asked only of female key informants. In addition, some
+direct observation questions have been included for the enumeration team. The tool is attached in
+annex.
+
+ 2.4. Training and data collection.
+The Assessment Working group led the process of fieldwork planning, training and execution of the
+assessment. Overall, seven training sessions for the enumerators were conducted in three provinces,
+including Sukkur and Hyderabad in Sindh, Dera Ghazi Khan in Punjab and Peshawar, Shangla, DI Khan
+and Upper Dir in KP. In addition, one training of trainer session was conducted in Peshawar for the lead
+trainers of KP. In total, over 550 enumerators participated in training sessions and subsequent data
+collection in 25 identified districts. Training sessions covered training on the tool, interview techniques
+and specific methodology opted for the MSRNA. The training of enumerators included a focus on data
+responsibility: the safe, ethical and effective management of data.
+
+Field data collection was started just after the training sessions. All respective PDMAs facilitated access
+and provided coordination support to the fieldwork. Enumerators from participating organizations were
+engaged in data collection. Detailed fieldwork plans were developed for all districts outlining key
+activities, responsible entities, timelines and associated assumptions/risks. Under the overall leadership
+of PDMAs, fieldwork highlighted the roles and responsibilities of all stakeholders. Informed consent was
+obtained from all key informants to ensure legitimate data collection by ensuring all had the opportunity
+to make an informed decision about their participation in interviews.
+
+To expedite the data entry and transfer process, mobile-based data collection was used. The
+questionnaire was designed in KOBO (a free and open-source toolkit for data collection and analysis in
+humanitarian emergencies). KOBO was also used to ensure data quality through pre-defined validation
+checks.
+
+In addition, monitoring plans were developed for each district. UN organizations present in assessment
+districts and government officials were engaged in monitoring activities.
+
+Field activity began with training sessions in Sukkur, Hyderabad and Peshawar on 8 September 2022 and
+data collection was completed in all locations by 17 September 2022.
+
+ 8
+ Table 2.1: MSRNA Sample size and gender of the respondents
+
+ Male Female Mixed
+Province District Total
+ KIs KIs KIs
+ CHARSADDA 37 38 0 75
+ CHITRAL UPPER 0 0 20 20
+ D. I. KHAN 152 150 1 303
+ KOHISTAN LOWER 55 3 0 58
+KP KOHISTAN UPPER 37 0 0 37
+ LOWER DIR 59 57 1 117
+ NOWSHERA 38 32 0 70
+ SWAT 61 35 6 102
+ TANK 39 41 3 83
+ UPPER DIR 71 56 6 133
+Total KP 549 412 37 998
+ DG KHAN 37 39 1 77
+Punjab
+ RAJANPUR 58 47 4 109
+Total
+ 95 86 5 186
+Punjab
+ BADIN 109 80 8 197
+ DADU 112 82 4 198
+ JACOBABAD 50 45 5 100
+ JAMSHORO 71 71 13 155
+ KAMBAR SHAHDADKOT 62 40 4 106
+ KHAIRPUR 54 52 7 113
+Sindh LARKANA 58 47 1 106
+ MATIARI 85 44 11 140
+ MIRPUR KHAS 120 119 4 243
+ NAUSHAHRO FEROZE 51 53 0 104
+ SANGHAR 71 71 0 142
+ SHAHEED BENAZIR ABAD 58 7 0 65
+ SHIKARPUR 58 55 2 115
+Total
+ 959 766 59 1784
+Sindh
+
+Total
+ 1603 1264 101 2968
+overall
+
+ 9
+ 2.5. Data management and cleaning
+To ensure the secure storage and transfer of data throughout the data management process, AWG
+agreed to use the KOBO toolbox, which enables confidentiality, safety and security of the data. Data was
+stored on a secure server allowing access only to required users. Access to different data types was
+restricted based on their level of sensitivity in the Data and Information Sensitivity Classification. All
+personal information including name, telephone numbers and any specific information that could be
+used to identify the respondents were omitted from the master data file.
+
+A dedicated technical team performed data cleaning with pre-agreed protocols. A data cleaning
+checklist was developed to streamline the cleaning process. Data cleaning covered identification of
+erroneous responses, outliers as well as ambiguous information.
+
+The de-identified and cleaned MSRNA data are owned by the PDMAs and the humanitarian community
+operating in the Pakistan crisis collectively. The MSRNA data involves significant time, financial
+resources, HR investment and thus the use of this data is encouraged as widely as possible to derive
+maximum benefit, following the Data and Information Sensitivity Classification.
+
+ 2.6. Data analysis and reporting
+Analysis followed a pre-agreed analysis plan. Sector leads were responsible for conducting specific
+analyses and drafting their respective report sections. Draft findings were shared and vetted by
+respective PDMAs and the Humanitarian Country Team.
+
+ An enumerators is interviewing a disabled person in an IDPs camp at Kotri, Sindh
+
+ 10
+3. Findings
+ 3.1. Profile of key informants
+According to the methodology, field teams were asked to collect information from multiple key
+informants from each community with separate interviews among male and female key informant
+groups. As highlighted in the methodology section, a total of 2,968 group interviews were conducted. A
+total of 54 percent of the interviews were
+ Figure 3.1. Gender of Key Informants
+conducted with male key informants, 43
+percent with female key informants and three Female Male
+percent with mixed groups in which both male 63%
+and female key informants participated jointly. 56% 54%
+Mixed interviews were conducted in very few 43% 46%
+locations where it was compatible with local 37%
+
+culture and, in many cases recommended by
+the communities themselves. In 2,968
+interviews, a total of 8,437 key informants
+participated. Overall, 57 per cent of the total
+ KP Punjab Sindh
+key informants were male and 43 per cent
+were female. Provincial breakdown of the gender of key informants is presented in Figure 3.1.
+Interviews with female key informants were conducted in almost all districts, with the exception of
+Upper and Lower Kohistan in KP due to strict cultural constraints.
+
+Teams were asked to include persons with disabilities, as well as persons from minority groups within
+the group of key informants. Some additional interviews were also conducted exclusively with persons
+with disabilities and minority persons. Among the 2,968 interviews, persons with disabilities participated
+in 477 interviews and 90 interviews were conducted with persons with disabilities only. Similarly, in 287
+interviews, at least one person from a minority group participated and 261 interviews were conducted
+with minorities only.
+
+Profiles of key informants vary. They identified themselves as an active community member (11 per
+cent), chief of village/tribe (10 per cent), representative of a community-based organization (nine per
+cent) or through their profession. Around 51 per cent of female key informants identified themselves as
+housewives. The average age of female and male KIs were reported to be 40 and 41 years respectively.
+Province-wise averages and minimum-maximum ages are presented in Table 2.
+
+ Table 3.1: Average and minimum-maximum age of the key informants
+
+ Province Female Male
+ Mean Minimum Maximum Mean Minimum Maximum
+ KP 38 15 75 40 18 84
+ Punjab 42 18 85 44 18 100
+ Sindh 40 16 93 41 15 100
+ Overall 40 15 93 41 15 100
+
+ 11
+Interviews were mostly conducted in rural villages, as they represent the majority of the affected area.
+Overall, 93 per cent of interviews were conducted in rural settings, three per cent in urban town, 2 per
+cent in relief camps and one per cent in spontaneous camps/settlements. In Sindh, specifically in Dadu,
+Kambar Shahdadkot, Nowshehro Feroze, and Shaheed Benazirabad, a significant number of interviews
+were conducted either in relief camps or spontaneous settlements.
+
+In around 10 per cent of assessed communities, key informants reported that some of the Afghan
+refugees are also living in the affected village. Refugee presence was mostly reported in the districts of
+Nowshera, Lower Dir and Upper Dir in KP and Shikarpur, Larkana, Sanghar and Mitiari in Sindh. Overall,
+the proportion of refugees in the affected population is around one per cent.
+
+ 3.2. Vulnerable population
+The MSRNA assessed the prevalence of several vulnerable populations among the affected
+communities, such as pregnant and lactating women, often considered vulnerable in cases of disaster,
+displacement or temporary relocation, due to their specific needs. MSRNA findings indicated that in
+more than 90 per cent of the affected communities, there were pregnant and/or lactating women.
+Overall according to Key Informants, six per cent of the women aged 15-49 were reportedly pregnant
+and eight per cent were lactating. The ratio of pregnant and lactating women was slightly higher in the
+communities living in relief or spontaneous camps, increasing their vulnerabilities in less such secure
+environment.
+
+The ratio of disabled persons was reportedly low, at less than one per cent overall and in all provinces.
+There are two potential reasons for this: first key informants can only provide an approximation for
+demographic indicators, and second, in the absence of a formal disability assessment module, the
+definition of disability is subjective and can vary from KI to KI. Nevertheless, MSRNA includes dedicated
+interviews with disabled people to ensure capturing of their needs, which are included in subsequent
+sections of this report.
+
+Similarly, key informants reported that only two per cent of households in their communities are being
+headed by a child under 18. The prevalence varies from one to eight per cent across districts. Key
+informants also reported that around three per cent of the households were headed by a woman, with a
+variation of one to nine per cent across districts assessed during the MSRNA 3.
+
+ 3.3. Displacement situation
+Due to shelter damages and stagnant water in many locations at the time of assessment, affected
+people have been displaced or temporarily relocated to other locations. People had either moved to
+relief camps managed by government or civil society organizations or stayed in spontaneous
+settlements or informal evacuation centres in nearby safe places, on the side of highways or in public
+buildings. Displacement and lack of shelter likely to expose women and girls to sexual violence and other
+forms of GBV as they must be sharing limited space with little or no safety and privacy.
+
+At the time of assessment, it was estimated that 22 per cent of affected people were not living in their
+places of habitual residence. Among them, some nine per cent were reportedly living in relief camps, six
+per cent in spontaneous camps and eight per cent with host communities in nearby areas. The
+
+3
+ It is pertinent to mention that key informants can provide estimations on the basis of their perceptions about
+household level indicators and should not be considered as statistically significant findings.
+
+ 12
+displacement/relocation ratio was significantly higher in Sindh where over 40 per cent of the affected
+population was away from the location of their homes. Among them, 21 per cent were living in relief
+camps, 14 per cent in spontaneous
+ Figure 3.2. Per cent of affected people temporarily
+camps and six per cent in host
+ displaced
+communities. The majority of
+displacement/relocation was reported In relief camps In spontaneous camps With host communities
+
+from Dadu, Jamshoro, Kambar
+ 21%
+Shahdadkot, Nowshehro Feroze,
+Sanghar and Shaheed Benazirabad. 13% 14% 14%
+
+ 8% 9% 8%
+Similarly, over one-third of the people 6% 6%
+ 8%
+
+in assessed areas of Punjab were 3% 3%
+
+relocated or temporarily displaced due
+to floods, with 13 per cent of affected KP Punjab Sindh Overall
+
+people living in relief camps, nine per
+cent in spontaneous camps and 14 per cent in host communities. In KP, people staying in relief camps
+and spontaneous camps were reported mostly from DI Khan, while some people from Nowshera, Swat,
+Kohistan and Lower Dir were living with host communities.
+
+ 3.4. Assistance received
+When key informants were asked about the assistance received after the floods, three-quarters replied
+that they haven’t received anything. The proportion of key informants who confirmed receiving the
+assistance was significantly higher in Punjab (58 per cent), followed by KP (36 per cent) and lowest in
+Sindh (15 per cent). In KP, the highest assistance delivery was reported from Chitral and Nowshera
+where two third of key informants confirmed that they received some form of assistance. Conversely,
+very few KIs from Upper and Lower Dir reported delivery of humanitarian assistance in their
+villages/communities. In Sindh, Jacobabad and Kambar Shahdadkot were among the districts where
+least assistance delivery was reported.
+
+Those who confirmed receiving assistance were asked about the type of assistance they received. A vast
+majority of key informants (83 per cent) reported that their communities received food assistance,
+followed by tents (45 per cent).
+
+ Figure 3.3. Per cent of communites reported Figure 3.4. Type of assistance received
+ receiving assistance
+ Food 83%
+ Tents 45%
+ 58%
+ Water 29%
+ Medicine 28%
+
+ 36% Clothes 19%
+ Cooking utensil 15%
+ 25% Blankets 13%
+ 15% Mosquito nets 10%
+ Voucher/cash 5%
+ Hygiene kits 5%
+ Plastic sheeting 5%
+ Punjab KP Sindh Overall
+
+ 13
+Twenty-nine per cent received water and health assistance, including medicines. Other than this,
+communities confirmed receiving clothes, cooking utensils, blankets, mosquito nets, hygiene kits and
+plastic sheeting, among others.
+
+When asked who provided the assistance, key informants reported that most assistance was provided
+by the government, private sector and philanthropists. Forty-five per cent of KIs confirmed receiving
+assistance from private sector and philanthropists, 44 per cent reported receiving from government, and
+30 per cent received through some NGOs. Eleven per cent reported other sources and mostly
+mentioned the names of local faith-based organization.
+
+Forty per cent of key informants were not satisfied with the assistance they were provided. Some 43 per
+cent were partially satisfied and only 15 per cent were fully satisfied. Among the 83 per cent not
+completely satisfied, reasons for dissatisfaction were cited as assistance being insufficient for all
+households in need (75 per cent), assistance not meeting most important needs (28 percent), assistance
+being provided only to influential people with connections (19 per cent) and 15 per cent raised concerns
+over the quality of assistance provided. Dissatisfaction was slightly higher among male key informants as
+compared to female key informants. In addition, 44 per cent of the key informants (60 per cent of KIs
+from Punjab, 53 per cent of KP and 25 per cent of Sindh) raised their concerns regarding the behaviour
+of aid workers. Key reasons reported include unavailability of assistance required (40 per cent KIs
+reported this), aid workers didn’t have required information (36 per cent), they behaved inappropriately
+with few of the community members (30 per cent), or they were disrespectful (20 per cent).
+
+ Figure 3.5. Satisfaction with provided Figure 3.6. Satisfaction with provided
+ assistance assistance
+
+ Completely satisfied Somewhat satisfied Not at all satisfied Completely satisfied Somewhat satisfied
+ Not at all satisfied
+
+ 29%
+ 33% 23%
+ 40% 28% 28%
+ 54% 37%
+ 55% 53%
+
+ 49%
+ 48% 45% 52%
+ 44% 43%
+ 43%
+ 39% 42%
+ 40% 25% 28%
+ 19% 20%
+ 23% 5% 4%
+ 21% 15%
+ 5% Male Female Male Female Male Female
+ KP Punjab Sindh Overall KP Punjab Sindh
+
+ .
+
+ 14
+Key informants also identified multiple challenges in accessing humanitarian aid. The most commonly
+cited reasons included political interference in aid distribution (31 per cent), disputes between
+recipients at distribution points (26 per cent), lack of documentation (20 percent) and the provision of
+assistance that did not respond to actual needs (19 per cent). When it comes to vulnerability criteria, 18
+per cent raised the issue of lack of female staff among aid workers as a key challenge to accessing
+assistance. Lack of specific arrangements for elderly and disabled as well as safety/security concerns for
+female community members were also highlighted as major issuess.
+
+ Figure 3.7. Challenges in accessing the humanitarian assistance
+
+ Political interference in distribution of aid 31%
+ Dispute between recipients at distribution points 26%
+ Lack of documentation 20%
+ Assistance did not respond to the actual needs 19%
+ No female staff providing services 18%
+ Not safe for girls/women to travel to the service sites 12%
+ Arrangements for persons with disabilites are not in… 12%
+ Location of services are not convinient for girls/women 11%
+ Arrangements for the elderly are not in place 9%
+ Some specific groups of people are excluded 8%
+ Hours are not convient for girls/women 6%
+ Aid providers are asking for favors in return of… 4%
+
+ 3.5. Access and environment
+Overall, issues related to physical access to communities were reported in more than half of the sites
+surveyed. Access issues were most common in Kohistan, DI Khan, and Tank in KP, DG Khan and Rajanpur
+in Punjab and Nowshehro Feroze, Dadu, Shaheed Benazirabad and Shikarpur in Sindh.
+
+Among KIs who reported access issues, Figure 3.8. Obstructions in access
+77 per cent said that access roads to
+their village/community were Access roads are damaged Rain/flood water on the roads
+
+damaged due to floods, 68 per cent Damage to bridge Damage to culverts
+
+reported that rain/floods water is still 87%
+ 82% 82%
+on the roads, 34 per cent reported 72%
+ 76%
+ 68%
+damages to bridges and 22 per cent 52%
+ 48%46%
+reported damages to culverts. 36% 34%
+ 29%
+Stagnant water was mostly reported in 27%
+ 18% 22%
+ 15%
+Sindh where 82 per cent of KIs
+reported water on roads. In Punjab
+and KP, more female KIs perceived KP Punjab Sindh Overall
+
+ 15
+access issues as compared to male KIs., indicating they may face increased challenges in moving around
+to access assistance and services. This will need to be taking into considering when designing
+programme delivery to ensure it is gender responsive.
+
+Floods also produced enormous effects on the environment. Two third of key informants reported that
+significant waste has been
+generated in proximity to Figure 3.9. Type of waste generated after the floods
+their communities/villages Natural waste (trees/plants etc.) Debris/mud
+since the flood. Natural
+ Dead livestock Electronic waste (TV, computer, car etc.)
+waste, including trees and
+plants along with debris 88%
+ 83%
+ 77% 79% 73% 73%
+and mud were the most 66% 67%
+ 60%
+commonly reported by KIs. 48%
+ 56%
+
+In addition, 56 per cent of 41%
+
+KIs reported some dead 19% 15%
+ 10%
+livestock affecting the 2%
+environment of their
+ KP Punjab Sindh Overall
+community. Fifteen per
+cent reported electronic waste in their surrounding area, with the highest proportion from Sindh.
+
+ 3.6. Community Engagement
+Sufficient and timely sharing of critical lifesaving and operational information with affected communities
+about the provision of humanitarian assistance, services and their procedures can save lives, livelihoods
+and resources, as well as ensure individuals, families and communities can use their agency to make the
+best decision for their continued survival. According to the MSRNA findings, 28 per cent of KIs reported
+that no information has been shared with their communities regarding humanitarian assistance after
+the floods. While 72 per cent
+ Figure 3.10. Has community received information about
+did report receiving some humanitarian assistance
+information, only 22 per cent
+ 36%
+considered that provided
+information was clear and thus 27%
+ 29%
+ 26%
+ 28%
+ 25%
+helpful to community members. 20% 22%21%
+Twenty-one per cent reported 15%
+ 17%
+ 15%
+that provided information was 11% 10%
+ 6% 7% 7% 7% 6%
+not clear, seven per cent 5%
+highlighted that information
+came very late and six per cent KP Punjab Sindh Overall
+complained that it was
+ No information has been shared Yes, and it is clear
+provided to only a few
+ Yes, but it is not clear Yes, but it comes too late
+community members.
+ Shared with some in the community
+
+ 16
+KIs expressed that their communities generally prefer to receive information through traditional
+sources. When asked about preferred channels of communication, 55 per cent mentioned that
+community members generally prefer to get information through friends, family members and
+neighbors. Social media was found to be the next most common source of information, by, with 46 per
+cent of KIs noting it as a preferred information source. Community leaders, religious leaders,
+government officials, TV and SMS were also reported as common information sources by KIs.
+
+ Figure 3.11. Preferred way to receive the information
+
+ Friends, family, neighbors 55%
+
+ Social Media 46%
+
+ Community leaders 44%
+
+ Religious leaders 25%
+
+ Government officials 24%
+
+ TV 16%
+
+ SMS 14%
+
+ Aid workers 6%
+
+ Radio 5%
+
+Overall, only 21 per cent of the key informants stated that community members were well aware of
+complaints and feedback mechanisms in place regarding the provided humanitarian assistance.
+Awareness about CFM was slightly higher in Punjab where 26 per cent of KIs were aware, compared to
+19 per cent in KP and 22 per cent in Sindh.
+
+ 3.7. Education
+The large-scale destruction of school facilities caused by the 2022 monsoon floods has put more than
+1.96 million children at risk of losing out on education in 25 districts assessed by the MSRNA. Schools in
+these districts are severely or completely damaged or are being used as temporary shelters by those
+forced to flee their homes.
+
+ 17
+Overall, 11 per cent of schools in the
+surveyed districts are reported to be Figure 3.12. Schools damaged by province (%).
+completely damaged and 23 per cent 46.73%
+are partially damaged. The share of
+schools fully or partially damaged is 34%
+ 31%
+the largest in Sindh (46.7 per cent), 28.55%
+ 23% 23%
+followed by Punjab (28.5 per cent),
+ 16%
+and KP (2.3 per cent). 11%
+ 6%
+In addition, 3,477 schools are being 0.2% 2%
+ 2.28%
+used as temporary shelters or camps
+ KP Punjab Sindh Overall
+across the three provinces. Most of
+these are in Sindh (98 per cent), while % Fully damaged % Partially damaged % of damage
+
+the remaining 2 per cent are in
+Punjab.
+
+The 4,229 fully damaged schools in the surveyed districts are expected to be closed for a prolonged
+period, disrupting access to education. This gap in education facilities has the potential to aggravate an
+already serious problem of school dropout, particularly among girls, and further exacerbate learning
+losses from long school closures during the COVID-19 pandemic. At the same time, partially damaged
+schools are neither safe nor ready to accommodate students returning to schools. Making schools safe
+again is critical to support the swift resumption of the education system and mitigate the risk of
+dropping out.
+
+Children staying in temporary shelters
+
+A significant proportion of children in surveyed districts are staying in temporary shelters/camps,
+particularly children of primary school age. In the surveyed districts of Sindh, for instance, an estimated
+24 per cent of boys and 25 per cent of girls between 6 and 10 years old are in temporary shelters.
+Similarly, in Punjab 20 per
+cent of boys and 26 per cent Figure 3.13. Percent of children staying at temporary shelter
+of girls in this age group are 24% 26% 25%
+ 20% 19%
+living in temporary settings. 17% 15% 16%
+ 11% 10%
+Among older children (11-18 7% 6%
+years old) in surveyed
+districts of Punjab and Sindh, Boys Girls Boys Girls
+the percentage of those living Age group Age group
+in temporary shelters is in 6 to 10 11 to 18
+
+the range of 15 to 19 per KP Punjab Sindh
+cent.
+
+Most urgent educational needs
+
+There is an immediate need to provide safe and protected learning spaces to children, including
+adolescents, displaced by the recent floods to prevent protracted learning losses. The top three needs
+identified by community members in surveyed districts include setting up safe spaces to hold classes for
+girls and boys (43 per cent), repairing damaged classes (38 per cent), and establishing learning spaces in
+
+ 18
+ close proximity to communities for safe access, especially for girls (27 per cent). Other important needs
+ identified include securing water and sanitation facilities at learning sites, repair/replacement of
+ damaged school furniture, replacement of school equipment, and replacing children’s school supplies.
+
+ Fig 3.14. Most urgent education needs
+
+ Safe spaces to hold classes for girls and boys 43%
+ Repair of damaged buildings 38%
+ Establishment of learning spaces 27%
+ Securing water & sanitation facilities at learning sites 18%
+ Repair of damaged school furniture in school 17%
+ Replacing teaching supplies/kits 14%
+Repair of damaged water and sanitation facilities in school 13%
+ Replacing children’s school supplies 12%
+ Replacing textbook materials 10%
+ Dewatering of schools and clear pathways/Road to reach… 7%
+ Need for psychosocial support 5%
+ Referring flood-affected children to other schools 4%
+ Replacing adolescent girls’ MHM kits 2%
+
+ 3.8. Food Security, livelihood and agriculture
+ The floods have caused huge damages and losses to the food security and agriculture sector, making it
+ one of the most hard-hit sectors, with urgent lifesaving needs felt across affected areas.
+
+ Livelihoods
+
+ Sixty-three 63 per cent of KIs reported that agriculture and non-agriculture-based livelihoods were
+ affected. The effects were reportedly greatest in Sindh (76 per cent), followed by Punjab (75 per cent)
+ and KP (69 per cent).
+
+ Ninety-four per cent of respondents Figure 3.15. Percent of households whose
+ reported agriculture-based livelihoods as livelihoods were affected due to floods
+ 75% 76%
+ the most affected, with livestock-based 63%
+ livelihoods sources a close second (78 per 56%
+
+ cent), followed by daily labor in non-
+ agriculture sector (76 per cent), shop
+ keeping/trade/business (50 per cent), sale
+ of handicrafts (23 per cent), regular
+ Overall Khyber Punjab Sindh
+ jobs/employment (16 per cent), remittances Pakhtunkhwa
+ (six per cent) and other sources of livelihood
+ (assistance/BISP/EHSAS payments etc.) (13 per cent).
+
+ 19
+Further, around three quarters of respondents reported that people were unable to work due to floods,
+85 per cent in Punjab, 75 per cent in Sindh and 71 per cent in KP. This will have serious implications on
+their ability to earn income and meet food
+consumption and other essential needs. Figure 3.16. People unable to work because of
+ recent floods
+Damage and loss of livelihood assets due to
+ 85%
+floods will also affect income generation 74% 71% 75%
+
+activities. Around 60 per cent of
+ 23% 26% 22%
+respondents reported loss of transport 14%
+ 2% 3% 1% 2%
+related livelihood assets (motor bike,
+rickshaw, bicycle, carts, etc.), around 60 Overall Khyber Punjab Sindh
+ Pakhtunkhwa
+per cent reported loss of agriculture-
+related tools, 44 per cent reported loss of Yes No Don't Know
+
+agriculture machinery, 29 per cent
+reported loss of sewing machines, 22 per cent reported loss of grain mills, 23 per cent reported loss of
+non-agricultural tools/machinery and 31 per cent reported damages to shops/business place/stalls/
+mobile shops, whereas 12 per cent reported no damages/losses to livelihood assets. Across the
+provinces, damages/losses of livelihood assets are reported to be considerably higher in Sindh followed
+by Punjab and KP districts.
+
+Agriculture: Crops sub-sector
+
+Crops have been badly affected by the floods. Overall, around 35 per cent of households (54 per cent in
+Punjab, 36 per cent in Sindh and 33 per cent in KP) were engaged in crop cultivation in the flood
+affected areas.
+
+As per official government statistics as of 21 September 2022, around 6.5 million acres of
+crops/orchards have been affected across Pakistan, of which around 4.8 million are in Sindh, 0.9 million
+in Balochistan, 0.7 million in Punjab and 0.15 million in KP.
+
+As per MSRNA key informants, overall, floods are estimated to have damaged 70 per cent of
+crop/vegetable cultivation areas (in acres)
+and around 30 per cent of orchard areas (in Figure 3.17. Percentage of crops and orchards
+acres). The highest estimated crop/vegetable area (acres) affected due to flooding
+damages (82 per cent) have been reported in
+Sindh, followed by Punjab (76 per cent) and 82%
+ 76%
+ 70%
+KP (63 per cent). Similarly orchards were 63%
+ 47%
+mostly heavily affected in Sindh (47 per cent)
+ 30%
+followed by KP (24 per cent) and Punjab (18 24%
+ 18%
+per cent).
+
+Types of crops affected included rice, cotton, Overall Khyber Punjab Sindh
+ Pakhtunkhwa
+sugarcane, maize, onions, tomatoes, chilies,
+other kharif vegetables, pulses, and fodder. Crops and vegetables Orchards
+Affected orchards included mangoes,
+bananas, dates, guava and peaches. Most affected orchards were being harvested or near harvesting.
+
+ 20
+Table 3.2: Crop/vegetable and orchard area damaged by monsoon rains/flooding
+
+ Other
+ Cotton Sugarcane Maize Millet Sorghum pulses Onion Tomatoes fodder Orchards
+ Rice
+ vegetables
+
+ Overall 44% 25% 27% 57% 15% 6% 19% 32% 43% 39% 30% 29%
+
+ KP 30% 2% 28% 84% 19% 7% 23% 34% 56% 47% 39% 42%
+
+ Punjab 70% 96% 21% 28% 20% 6% 25% 19% 6% 26% 17% 2%
+
+ Sindh 64% 52% 25% 9% 5% 4% 9% 29% 25% 25% 14% 10%
+
+Overall, on average, 38 per cent of farming households are estimated to have lost cereals stored for
+household consumption, mostly in Sindh (57 per cent) followed by Punjab (49 per cent) and KP (29 per
+cent).
+
+Agriculture infrastructure
+
+Around half of KIs reported severe damages to farm-to-market roads, 28 percent reported moderate
+damages, 14 percent reported slight damages and only eight percent reported no damages. Across the
+provinces, severe damages to farm-to-market roads were reportedly highest in Sindh, followed by
+Punjab and KP. The damages of farm-to-market roads as well as blockages/damages to highways is
+disrupting the food supply chain and causing shortage of food in the local markets.
+
+In terms of damages to irrigation infrastructure, 67 per cent of the surveyed villages reported severe
+damages, 22 per cent reported moderate, nine per cent each reported slight or no damages, while
+irrigation infrastructure was
+ Figure 3.18. Flood disaster caused damage to irrigation
+not available in three percent infrastructure
+of the villages surveyed. Across
+the provinces, damages to Sindh 61% 24% 7% 5% 3%
+irrigation infrastructure are
+ Punjab 57% 37% 1%5% 0%
+mostly reported in KP,
+followed by Sindh and Punjab. Khyber Pakhtunkhwa 71% 20% 5%1% 3%
+
+Among all types of irrigation Overall 67% 22% 6%3% 3%
+infrastructure, irrigation
+ 0% 20% 40% 60% 80% 100%
+channels were reported to
+have sustained the heaviest Severely damaged Moderately damaged
+
+managed, with damaged Slightly damaged Not damaged
+
+irrigation channels reported by No Irrigation System Available
+
+85 per cent of respondents
+followed by solar panels for irrigation of crops/orchards (35 per cent) and tube wells (34 per cent).
+
+ 21
+Livestock
+
+Livestock is the core asset of rural households and a major source of household food (dairy)
+consumption and livelihood/income. The livestock sub-sector has also been adversely affected by floods
+which has resulted in huge livestock losses and increased risk of livestock diseases and mortality among
+the remaining ruminants.
+
+As per official government statistics as of 21 September 2022, around 1.0 million animals perished
+across Pakistan, of which around 500,000 are estimated to be perished in Balochistan, 250,000 in Sindh,
+205,000 in Punjab and 21,328 in KP. In
+addition, 21,625 animal shelters/sheds have Figure 3.19. Percent of livestock holders who
+ lost livestock due to floods
+been also damaged (fully or partially) due to
+monsoon rains/flooding, of which around 21, 44%
+
+500 damaged are in Sindh and 2,142 in 35%
+ 31%
+Balochistan. 25%
+
+Overall, around 37 per cent of the households
+in the assessed districts keep livestock, 51 per
+cent keep livestock in Punjab followed by 36
+ Overall Khyber Punjab Sindh
+per cent each in Sindh and Balochistan. Pakhtunkhwa
+Further, 31 per cent of livestock holders have
+lost at least one animal/poultry due to floods, mostly in Sindh (44 per cent) followed by 35 per cent in
+Punjab and 25 per cent in KP.
+
+Overall, cattle are the most reported livestock that perished due to floods, as reported by 92 per cent of
+the key informants, followed by goats (86 per cent), poultry (61 per cent), sheep (58 per cent), donkeys
+(34 per cent) and camels (six per cent), with varied picture across provinces, but mostly reported in
+Punjab districts (Dera Ghazi Khan and Rajanpur).
+
+In addition, around 18 percent of the livestock holders sold at least one animal/poultry due to floods
+(distress sale), mainly in Sindh (30 per cent)
+followed by Punjab (21 per cent) and KP (12 Figure 3.20. Percent of livestock holders lost
+per cent). Further, apart from loss of fodder/feed stored for livestock due to recent
+ floods
+livestock, there is also risk of mortality of
+ 63%
+remaining livestock as overall, around 54 per 54% 53%
+ 51%
+cent of the livestock holders also reported
+loss of fodder/feed stored for their livestock.
+Fodder/feed losses were reported mostly in
+Sindh (63 per cent) followed by Punjab (53
+per cent) and KP (51 per cent). Overall Khyber Punjab Sindh
+ Pakhtunkhwa
+Damages to animal shelters/sheds is
+another major cost to flood affected livestock holders. Overall, 50 per cent of the animal shelters/sheds
+have been damaged due to floods, mainly in Sindh (65 per cent) followed by Punjab (59 per cent) and KP
+(37 per cent).
+
+ 22
+Across surveyed provinces, 57 per cent of livestock holders are facing a severe shortage of fodder/feed
+for livestock, with. the highest percentage
+reported in Sindh (68 per cent) followed by Figure 3.21. Percent of livestock holders facing
+ severe shortage of fodder/feed for livestock
+Punjab (59 per cent) and KP (52 per cent).
+ 68%
+Due to damages to farm-to-market roads 57% 59%
+ 52%
+and inter-district highways, the supply of
+livestock inputs has also been affected. The
+availability of fodder/feedstock in the village
+or nearby livestock inputs markets is also a
+major concern for livestock holders. Overall,
+ Overall Khyber Punjab Sindh
+34 per cent of livestock holders reported Pakhtunkhwa
+“severe shortage” of fodder/feedstock in
+the village/nearby livestock inputs markets, 45 per cent reported “limited availability”, 17 per cent
+reported “sufficiently available” whereas three per cent had no information. Across the surveyed
+provinces, availability of fodder/feed in the village/nearby markets is mainly a problem in Sindh (82 per
+cent reported severe shortage or limited availability) followed by KP and Punjab (around 79 per cent
+each).
+
+Due to adverse impacts on the ability of the livestock holders to earn income, they are short of cash and
+other resources to purchase animal feed/fodder. Overall, 36 per cent of KIs reported “no livestock
+holders have cash/resources to purchase animal feed/fodder”, 52 per cent reported “some livestock
+holders have cash/resources” and nine percent reported “majority of the livestock holders have
+cash/resources”.
+
+Floods, along with limited availability of fodder/feed and stagnant water in many areas is causing
+livestock diseases which may subsequently result in more losses of livestock. Overall, 85 per cent of the
+surveyed villages reported signs of animal disease outbreak, mostly reported in Punjab (90 per cent of
+the livestock holders) followed by Sindh (86 per cent) and KP (83 per cent).
+
+ Figure 3.22. Livestock holders who have Figure 3.23. Signs of animal disease outbreaks
+ cash/resources to purchase feed/fodder for in the village
+ animals
+ 3% 4% 0% 2%
+ Sindh 86% 12% 2%
+ 36% 35% 32% 38%
+ Punjab 90% 8% 2%
+ 52% 54% 59% 45%
+ Khyber Pakhtunkhwa 83% 16% 1%
+ 9% 7% 8% 14%
+ Overall Khyber Punjab Sindh Overall 85% 14% 1%
+ Pakhtunkhwa
+
+ Majority Some No Don't know Yes No Dont' know
+
+ 23
+Food Security
+
+Overall, according to key informants, 72 per cent of household have inadequate resources to buy food
+from markets. Across the provinces, in Sindh both male and female KIs responded that around three in
+four households don’t have adequate resources for food. In KP, 71 per cent of households are reported
+to have least resources for food, as per male and female KIs. In Punjab, the opinion of male and female
+KIs varies, with female KIs estimating 64 per cent and male KIs estimating 73 per cent of affected
+households have insufficient resources for food.
+
+ Figure 3.24. Percent of households with Figure 3.25. Days current food stock will last
+ inadequate resources to buy food
+ 14
+ 74% 74% 12 12
+ 73% 11
+ 72%
+ 71% 71% 10 10
+ 70% 9 9
+
+ 64%
+
+ Overall Khyber Punjab Sindh Overall Khyber Punjab Sindh
+ Pakhtunkhwa Pakhtunkhwa
+
+ Male Female Male Female
+
+Male and female KIs of MSRNA reported that, on average, households have 10 to 11 days of food stock
+for their own consumption. Among the provinces, in Sindh households have the least food stocks, with
+enough for nine days only as reported by both male and female KIs, in KP 10 to 12 days and in Punjab 12
+to 14 days.
+
+According to the findings of MSRNA, affected communities haven’t received significant food assistance.
+Overall, 14 per cent male KIs and 17 per cent female KIs confirmed that households in their communities
+received food assistance. Among the provinces, in Sindh 12 to 14 per cent of the households have
+received some food assistance. In Khyber Pakhtunkhwa 13 to 17 per cent of the households reported
+receiving the food. The situation was slightly better in Punjab, where 30 per cent of male KIs and 28 per
+cent of female KIs reported that households have received food assistance.
+
+When asked how the flood have affected food consumption among various population groups of the
+community, both male and female KIs reported that men, women and children have significantly or
+partially reduced their meals, compared to their routine food consumption. For example, according to
+male KIs, overall, 45 percent of men, 42 per cent of children and 39 per cent of women have partially
+reduced their meals. According to female KIs, 41 per cent of men, 40 per cent children and 35 per cent
+women were taking partial meals after the floods. Among the provinces, as reported by female KIs, one
+in two children (50 per cent) have reduced their meals in Punjab – the highest among the provinces.
+
+Access to Food Markets
+
+Functional food markets are an indicator of selling and buying food items and continuity of market-
+dependent livelihood sources. Overall, in the surveyed areas, 26 per cent of male KIs and 23 per cent
+
+ 24
+female KIs reported that food markets are fully functional. Another 44 per cent of male and 47 per cent
+of female KIs reported markets as partially functional and 27 per cent of male and 25 per cent of female
+KIs said not functional. .
+
+Markets accessibility is an indicator of access to market-based needs of the population. Overall, 47
+percent of male KIs reported that food markets are not physically accessible in the surveyed areas as
+compared to 49 percent of female KIs. Among the provinces, in Sindh physical access to markets is the
+most constrained, with 53 percent of male and 55 percent of female KIs reporting markets as inaccessible.
+
+Between 18-19 per cent of KIs estimated that markets would become fully functional after more than
+four weeks.
+
+When asked if sufficient food items were available in the markets, overall, 29 per cent of male and 32
+per cent of female KIs reported that sufficient food is available. 19 per cent reported adequate food
+items in the markets and another 28 percent of male and 25 percent of female KIs said that food items
+are available in markets but in insufficient quantities. Among the provinces, in Punjab and Sindh, 28
+percent of KIs reported insufficient food item availability, while in KP 26 per cent reported inadequate
+food availability. On average, 16 to 18 percent of male and female KIs respectively said plenty of food
+items are available.
+
+ Teams conducting interviews with female respondents in Sindh
+
+Food Security and Agriculture Sector Priority Needs of the Affected Population
+
+Overall, in the surveyed areas, both male and female KIs reported that affected communities’ top
+priority needs are food (male KIs 82 per cent, female KIs 88 per cent), livestock inputs (fodder/feed,
+vaccination) (male KIs 61 per cent, female KIs 49 per cent) and construction/rehabilitation of irrigation
+infrastructure (53 per cent male KIs 34 per cent female KIs). Female KIs (49 per cent) cited
+crops/orchards inputs as the third highest priority.. The construction/rehabilitation of animal
+shelters/sheds is another priority need as reported by 27 per cent male and 24 per cent female KIs.
+
+ 25
+Table 3.3: Priority food and livelihood needs as reported by male and female key informant
+ Khyber
+ Overall Pakhtunkhwa Punjab Sindh
+ Food 89% 88% 69% 93%
+ Livestock related (fodder/feed, 61% 54% 77% 76%
+ vaccines etc.)
+ Construction/rehabilitation of 53% 67% 29% 27%
+ Male
+ irrigation infrastructure
+ Crops/orchards related inputs 49% 49% 64% 48%
+ (seeds, fertilizers, plants etc.)
+ Construction/rehabilitation of 27% 22% 47% 33%
+ animal shelters/sheds
+ None 1% 1% 1% 0%
+ Food 88% 86% 88% 94%
+ Livestock related (fodder/feed, 49% 38% 49% 75%
+ vaccines etc.)
+ Crops/orchards related inputs 47% 42% 81% 52%
+ (seeds, fertilizers, plants etc.)
+ Female
+ Construction/rehabilitation of 34% 39% 25% 26%
+ irrigation infrastructure
+ Construction/rehabilitation of 24% 19% 35% 33%
+ animal shelters/sheds
+ None 4% 5% 0% 0%
+
+ 3.9. Health
+As per the analysis of the MSRNA data, almost three fourth of the key informants (KIs) reported
+inadequate healthcare as a serious issue, emphasizing the critical need for comprehensive healthcare
+services in disaster-hit districts.
+
+Access to the health facility
+
+Twenty-seven per cent of KIs reported that Basic Health Units (BHUs) are the nearest health facilities to
+their communities. This is followed by
+DHQ/THQ, Rural Health Centers, dispensaries Figure 3.26. Nearest health facility
+and private clinics, as highlighted in Figure 26. In
+Punjab, more than 50 per cent of KIs mentioned Basic Health Unit 27%
+
+BHU as the nearest facility as compared to 30 DHQ/THQ 17%
+per cent in KP and 23 per cent Sindh. Private Rural Health Center 13%
+clinics were most likely to be the nearest facility Dispensary 13%
+in KP (13 per cent) and Sindh (12 per cent) as Private clinic 12%
+compared to Punjab (two2 per cent). Other 11%
+
+Thirty-seven per cent of key informants
+reported that t

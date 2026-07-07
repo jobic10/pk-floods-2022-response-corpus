@@ -1,27 +1,1102 @@
-">
+Early Need Assessment- Nowshera, Charsadda, Swat, Tank and DI Khan Districts-Khyber Pakhtunkhwa
 
- Attachments 
+Table of Contents
+ ACRONYMS ............................................................................................................................................................ 2
+ 1. EXECUTIVE SUMMARY .................................................................................................................................. 3
+ 2. BACKGROUND AND CONTEXT ...................................................................................................................... 5
+ 2.1. Demographic profile of districts ................................................................................................................ 7
+ 3. ASSESSMENT METHODOLOGY ...................................................................................................................... 7
+ 4. STUDY FINDINGS ........................................................................................................................................... 8
+ 4.1. Damages Information ............................................................................................................................... 8
+ 4.2. Assistance received ................................................................................................................................... 9
+ 4.3. Access to information ............................................................................................................................. 11
+ 4.4. Safety during the current situation ........................................................................................................ 12
+ 4.5. Availability of basic services ................................................................................................................... 12
+ 4.6. Priority Needs .......................................................................................................................................... 13
+ 4.7. Vulnerable Groups .................................................................................................................................. 14
+ 4.8. Shelter ..................................................................................................................................................... 14
+ 4.9. Food and Livelihood ................................................................................................................................ 15
+ 4.10. Health .................................................................................................................................................. 18
+ 4.11. WASH ................................................................................................................................................... 21
+ 4.12. Mental Health and Psychosocial Support: ......................................................................................... 22
+ 4.13. Positive and Negative Coping Mechanism Adopted by Affected Population ................................... 23
+ 4.14. Protection ............................................................................................................................................ 23
+ 4.15. Education ............................................................................................................................................. 25
 
- Download Report 
- (PDF | 1.15 MB) 
+ 1
+ Early Need Assessment- Nowshera, Charsadda, Swat, Tank and DI Khan Districts-Khyber Pakhtunkhwa
 
- EXECUTIVE SUMMARY 
- This Early Needs Identification (ENI) exercise was jointly conducted by the International Rescue Committee (IRC), Pakistan Village Development program (PVDP), Environmental Protection Society (EPS) and Health Education and Development Society (HEADS) in five districts, i.e., Charsadda, Nowshera, Swat, Tank, DI Khan of Khyber Pakhtunkhwa (KP) province. Primary and secondary data were collected to provide a quick overview of the humanitarian situation and to identify the immediate needs of the flood-affected population. In addition, the ENI offers a base for developing a response plan for addressing the needs identified on the ground. For primary data collection, 87 Key Informant Interviews (KIIs) were conducted with the local key informants (both men and women), representatives of NGOs/INGOs/UN agencies and government departments. The secondary data was collected from the national and provincial disaster management authorities and other humanitarian agencies. The data thus generated from the primary and secondary sources were triangulated to identify priority needs, availability, and access to the basic needs of the target population. 
- According to the National Disaster Management Authority (NDMA) Situation Report issued on September 5th 2022, 1325 people died, and 12703 were injured in the country. Around 1,688,005 houses were damaged (including 559992 fully and 1128013 partially damaged) across the provinces. In addition, about 5735 KM of road infrastructure has vanished, 246 bridges have collapsed, many shops have been destroyed, and 750,481 animals have died. The Khyber Pakhtunkhwa province has also been affected by heavy rainfall and resultant flooding. The Provincial Disaster Management Authority (PDMA) KP reported 289 deaths and 348 severely injured. Around 87,772 houses have been damaged. Moreover, 1,589 KM of road infrastructure has vanished, 84 bridges have collapsed, and 20,412 livestock perished in the province. 
- The IRC Pakistan, through its partners, has been responding to the flood emergency since the onset of the emergency. This ENI will help inform IRC’s flood emergency response plan. The key findings of this ENI are as follows: 
- Access to Information: Overall, 49% of the population does not have or limited access to information. 
-The situation was comparatively more critical in Nowshera and Swat districts. People like to receive information about weather/floods, followed by information related to relief assistance, safe spaces/camp establishment, access to health services, Cash assistance and clean drinking water. 
- Safety: With regards to safety, around 43% of the sampled respondents reported that in the current situation, they were not at all feeling safe or not so safe, 37% were of the view that the community was feeling relatively safe, while 18% reported that community was feeling safe in the current situation. 
- Availability of Basic Services: Overall, a low percentage of the population reported having access to essential services due to the flood. On average, 44% population have access to food and livelihood, 44% to health services, 35% to shelters/housing, followed by mobile networks (33%), women protection (32%), child protection (29%), WASH services (29%), and education (26%). While hygiene supplies, including MHM, information services, legal assistance and MHPSS were the least accessible services to the population. 
- Priority Needs: Food and shelter were reported as the topmost priority needs, followed by health services, cash assistance, water and sanitation, non-food items including menstrual hygiene, education, mental health and psychosocial support and medical supplies for livestock. 
- Vulnerable Groups: Pregnant and lactating women are highly vulnerable, as reported by 84% of respondents, followed by persons with disabilities, women and adolescent girls, persons with critical illness, persons with chronic disease and mental health issues, religious minority groups and children of age 5 to 17 years. 
- Shelter: Top two reported shelter types were damaged houses and tents. Similarly, respondents also mentioned homes, collective accommodations, improvised shelters made from salvaged construction materials and temporary or transitional shelters other than tents. The main concerns related to shelter were: lack of essential household items, unavailability of covers, inhabitable houses, overcrowded shelters, unavailability of repair/construction material and land issues. 
- Food and Livelihood: 48% of the respondents (highest in Nowshera and Tank) reported their accessibility to the markets was challenged. Similarly, 49% of community respondents reported that markets in their areas were functional because these markets were disconnected from the primary market. 
-Moreover, in some areas of district Tank, the markets were submerged under the flood water. In total, 33% of respondents said their markets do not have sufficient supplies of essential commodities. Besides this, 36% of the respondents shared that food item prices have increased and were no more affordable. 
- Immediate Needs: Overall, 57% of the respondents highlighted cash assistance as their immediate need, and 49% mentioned food items, followed by shelters and non-food items. Regarding rehabilitation and recovery, community respondents believed restoring livelihood sources, repairing houses/shelters, Health facilities, WASH services, and school infrastructure would be vital. Some respondents from district Tank also highlighted the need for disaster-resilient infrastructures in future interventions. 
- Health: Around 72 HFs have been damaged in five districts (2 in Charsadda, 1 in DI Khan, more than 60 in Nowshera, and 1 in district Swat). Around 80% to 90% of HFs in flood-affected areas were without basic medical supplies. Regarding the availability of services at facilities, 71% of respondents stated that the existing health facilities have been providing the required services. However, the KIIs with government staff informed that 66% of health facilities do not have the needed supplies. According to communities and health officials, the health services situation was worst in the DI Khan district. Skin infection and Diarrhea were the major health concerns, followed by hypertension, Malaria/Dengue, and maternal and child health issues. Likewise, other gastrointestinal problems and respiratory issues were also reported. Regarding the availability of pregnancy and childbirth-related services, only 20% of community and 32% of government/NGO respondents said the availability of these services. The community demanded the below immediate support w.r.t health in their areas. These include transportation support to access health facilities, adequate supplies of medicines, followed by trained staff and 24/7 emergency services. 
- WASH: According to the community key informants, 65% of people don’t have access to clean drinking water in their communities. Overall, 54% of people don’t have sufficient water, 51% of women and girls face difficulties accessing latrine facilities (significantly when houses are damaged and if people are displaced), and 52% of the population does not have access to basic hygiene supplies. In contrast, 42% Early Need Assessment- Nowshera, Charsadda, Swat, Tank and DI Khan Districts-Khyber Pakhtunkhwahave no access to toilet facilities. In addition, 76% of community respondents and 87% of Govt./NGO staff reported the need for WASH services and supplies. 
- Protection: Overall, 52% of respondents reported that people in their community felt distressed due to current crises in their area. Most of them (80%) reported property loss as the primary reason for distress in the community, 65% reported lack of access to essential services, followed by loss of livelihood sources (55%), loss of valuables (43%), safety issues (22%), the prevalence of violence (16%) and other reasons including lack of information, and harassment etc. Respondents (69%) reported significant protection issues were psychological trauma, stress, and anxiety. Similarly, 29% believed that women and girls have no access to information due to communication barriers, 27% reported a lack of security in the area, and 27% reported restricted access to health services. Likewise, women, girls, and children were rated as a marginalized group, and they were exposed to protection-related issues. These include no access to education, child labour, psychological trauma, and violence against children. Child abuse and child/forced marriages were also reported as protection issues. Overall, 19% of respondents believed that protection concerns increased significantly in the current situation in the area. Safe spaces for women, adolescent girls and children, shelters, access to information, provision of dignity kits or hygiene items and referrals to service providers were identified as priority needs. 
- Education: According to government respondents, around five schools in district Charsadda, 13 schools in Nowshera, and 2 in Swat have been used as shelters for displaced populations due to floods. Only 26% of the respondents (in districts Charsadda, Nowshera and Tank reported access of their children to education facilities, while the remaining 74% said no access of children to education facilities, or they were reported not going to schools due to floods. Critical barriers in accessing education facilities and reasons for not sending their children to school were damaged school buildings/debris, unavailability of WASH facilities, distance from schools, children's engagement in income generation activities, debris in school and prevalence of protection issues/risk in the way to school. Most respondents stated that school building repair/rehabilitation/debris clearing was their most immediate need. 
+ACRONYMS
 
- <footer class="
+BHU Basic Health Unit
+DHQ District Head Quarter Hospital
+ENI Early Need Identification
+EPS Environmental Protection Society
+IRC International Rescue Committee
+KII Key Informant Interviews
+HEADS Health Education and Development Society
+LHW Lady Health Worker
+MHM Menstrual Hygiene Management
+MHPSS Mental Health Psychosocial Support
+MIRA Multi-Cluster/Sector Initial Rapid Assessment
+MoU Memorandum of Understanding
+NDMA National Disaster Management Authority
+NGOs Non-Government Organizations
+OOSC Out-of-school children
+OPD Outdoor Patient Department
+PDMA Provincial Disaster Management Authority
+PHC Primary Health Care
+PLW Pregnant and Lactating Women
+PVDP Pakistan Village Development Program
+PWD People With Disability
+RHCs Rural Health Centers
+THQ Tehsil Head Quarter
+UNHCR United Nations Human Rights Commission for Refugees
+UNICEF United Nations International Children Emergency Fund
+WASH Water, Sanitation and Hygiene
+
+ 2
+ Early Need Assessment- Nowshera, Charsadda, Swat, Tank and DI Khan Districts-Khyber Pakhtunkhwa
+
+1. EXECUTIVE SUMMARY
+
+This Early Needs Identification (ENI) exercise was jointly conducted by the International Rescue
+Committee (IRC), Pakistan Village Development program (PVDP), Environmental Protection Society (EPS)
+and Health Education and Development Society (HEADS) in five districts1, i.e., Charsadda, Nowshera,
+Swat, Tank, DI Khan of Khyber Pakhtunkhwa (KP) province. Primary and secondary data were collected
+to provide a quick overview of the humanitarian situation and to identify the immediate needs of the flood-
+affected population. In addition, the ENI offers a base for developing a response plan for addressing the
+needs identified on the ground. For primary data collection, 87 Key Informant Interviews (KIIs) were
+conducted with the local key informants (both men and women), representatives of NGOs/INGOs/UN
+agencies and government departments. The secondary data was collected from the national and provincial
+disaster management authorities and other humanitarian agencies. The data thus generated from the
+primary and secondary sources were triangulated to identify priority needs, availability, and access to the
+basic needs of the target population.
+
+According to the National Disaster Management Authority (NDMA) Situation Report issued on
+September 5th 2022, 1325 people died, and 12703 were injured in the country. Around 1,688,005 houses
+were damaged (including 559992 fully and 1128013 partially damaged) across the provinces. In addition,
+about 5735 KM of road infrastructure has vanished, 246 bridges have collapsed, many shops have been
+destroyed, and 750,481 animals have died. The Khyber Pakhtunkhwa province has also been affected by
+heavy rainfall and resultant flooding. The Provincial Disaster Management Authority (PDMA) KP
+reported 289 deaths and 348 severely injured. Around 87,772 houses have been damaged. Moreover,
+1,589 KM of road infrastructure has vanished, 84 bridges have collapsed, and 20,412 livestock perished
+in the province.
+
+The IRC Pakistan, through its partners, has been responding to the flood emergency since the onset of the
+emergency. This ENI will help inform IRC’s flood emergency response plan. The key findings of this
+ENI are as follows:
+
+Access to Information: Overall, 49% of the population does not have or limited access to information.
+The situation was comparatively more critical in Nowshera and Swat districts. People like to receive
+information about weather/floods, followed by information related to relief assistance, safe spaces/camp
+establishment, access to health services, Cash assistance and clean drinking water.
+
+Safety: With regards to safety, around 43% of the sampled respondents reported that in the current
+situation, they were not at all feeling safe or not so safe, 37% were of the view that the community was
+feeling relatively safe, while 18% reported that community was feeling safe in the current situation.
+
+Availability of Basic Services: Overall, a low percentage of the population reported having access to
+essential services due to the flood. On average, 44% population have access to food and livelihood, 44%
+to health services, 35% to shelters/housing, followed by mobile networks (33%), women protection
+(32%), child protection (29%), WASH services (29%), and education (26%). While hygiene supplies,
+including MHM, information services, legal assistance and MHPSS were the least accessible services to
+the population
+
+1
+ These districts were selected from the list of worse affected districts in the province reported by PDMA-KP
+ 3
+ Early Need Assessment- Nowshera, Charsadda, Swat, Tank and DI Khan Districts-Khyber Pakhtunkhwa
+
+Priority Needs: Food and shelter were reported as the topmost priority needs, followed by health services,
+cash assistance, water and sanitation, non-food items including menstrual hygiene, education, mental
+health and psychosocial support and medical supplies for livestock.
+
+Vulnerable Groups: Pregnant and lactating women are highly vulnerable, as reported by 84% of
+respondents, followed by persons with disabilities, women and adolescent girls, persons with critical
+illness, persons with chronic disease and mental health issues, religious minority groups and children of
+age 5 to 17 years.
+
+Shelter: Top two reported shelter types were damaged houses and tents. Similarly, respondents also
+mentioned homes, collective accommodations, improvised shelters made from salvaged construction
+materials and temporary or transitional shelters other than tents. The main concerns related to shelter were:
+lack of essential household items, unavailability of covers, inhabitable houses, overcrowded shelters,
+unavailability of repair/construction material and land issues.
+
+Food and Livelihood: 48% of the respondents (highest in Nowshera and Tank) reported their
+accessibility to the markets was challenged. Similarly, 49% of community respondents reported that
+markets in their areas were functional because these markets were disconnected from the primary market.
+Moreover, in some areas of district Tank, the markets were submerged under the flood water. In total,
+33% of respondents said their markets do not have sufficient supplies of essential commodities. Besides
+this, 36% of the respondents shared that food item prices have increased and were no more affordable.
+
+Immediate Needs: Overall, 57% of the respondents highlighted cash assistance as their immediate need,
+and 49% mentioned food items, followed by shelters and non-food items. Regarding rehabilitation and
+recovery, community respondents believed restoring livelihood sources, repairing houses/shelters, Health
+facilities, WASH services, and school infrastructure would be vital. Some respondents from district Tank
+also highlighted the need for disaster-resilient infrastructures in future interventions.
+
+Health: Around 72 HFs have been damaged in five districts (2 in Charsadda, 1 in DI Khan, more than 60
+in Nowshera, and 1 in district Swat). Around 80% to 90% of HFs in flood-affected areas were without
+basic medical supplies. Regarding the availability of services at facilities, 71% of respondents stated that
+the existing health facilities have been providing the required services. However, the KIIs with
+government staff informed that 66% of health facilities do not have the needed supplies. According to
+communities and health officials, the health services situation was worst in the DI Khan district. Skin
+infection and Diarrhea were the major health concerns, followed by hypertension, Malaria/Dengue, and
+maternal and child health issues. Likewise, other gastrointestinal problems and respiratory issues were
+also reported.
+
+Regarding the availability of pregnancy and childbirth-related services, only 20% of community and 32%
+of government/NGO respondents said the availability of these services. The community demanded the
+below immediate support w.r.t health in their areas. These include transportation support to access health
+facilities, adequate supplies of medicines, followed by trained staff and 24/7 emergency services.
+
+WASH: According to the community key informants, 65% of people don’t have access to clean drinking
+water in their communities. Overall, 54% of people don’t have sufficient water, 51% of women and girls
+face difficulties accessing latrine facilities (significantly when houses are damaged and if people are
+displaced), and 52% of the population does not have access to basic hygiene supplies. In contrast, 42%
+
+ 4
+ Early Need Assessment- Nowshera, Charsadda, Swat, Tank and DI Khan Districts-Khyber Pakhtunkhwa
+
+have no access to toilet facilities. In addition, 76% of community respondents and 87% of Govt./NGO
+staff reported the need for WASH services and supplies.
+
+Protection: Overall, 52% of respondents reported that people in their community felt distressed due to
+current crises in their area. Most of them (80%) reported property loss as the primary reason for distress
+in the community, 65% reported lack of access to essential services, followed by loss of livelihood sources
+(55%), loss of valuables (43%), safety issues (22%), the prevalence of violence (16%) and other reasons
+including lack of information, and harassment etc.
+
+Respondents (69%) reported significant protection issues were psychological trauma, stress, and anxiety.
+Similarly, 29% believed that women and girls have no access to information due to communication
+barriers, 27% reported a lack of security in the area, and 27% reported restricted access to health services.
+Likewise, women, girls, and children were rated as a marginalized group, and they were exposed to
+protection-related issues. These include no access to education, child labour, psychological trauma, and
+violence against children. Child abuse and child/forced marriages were also reported as protection issues.
+Overall, 19% of respondents believed that protection concerns increased significantly in the current
+situation in the area. Safe spaces for women, adolescent girls and children, shelters, access to information,
+provision of dignity kits or hygiene items and referrals to service providers were identified as priority
+needs.
+
+Education: According to government respondents, around five schools in district Charsadda, 13 schools
+in Nowshera, and 2 in Swat have been used as shelters for displaced populations due to floods. Only 26%
+of the respondents (in districts Charsadda, Nowshera and Tank reported access of their children to
+education facilities, while the remaining 74% said no access of children to education facilities, or they
+were reported not going to schools due to floods. Critical barriers in accessing education facilities and
+reasons for not sending their children to school were damaged school buildings/debris, unavailability of
+WASH facilities, distance from schools, children's engagement in income generation activities, debris in
+school and prevalence of protection issues/risk in the way to school. Most respondents stated that school
+building repair/rehabilitation/debris clearing was their most immediate need.
+
+2. BACKGROUND AND CONTEXT
+ • Pakistan has been enduring severe monsoon weather since June 2022, with a weighted rainfall 67 per
+ cent above normal levels in that month alone. As of August 27th, rain in the country is equivalent to 2.9
+ times the national 30-year average. This has caused widespread flooding and landslides, severely affecting
+ human lives, property, and infrastructure. To date, 72 districts across Pakistan have been declared as
+ calamity hit by the Government of Pakistan. These numbers remain dynamic given the ongoing rains, and
+ the number of calamity-declared districts is expected to increase.
+ • As of September 5th 2022, the National Disaster Management Authority (NDMA SITREP) reported that
+ the floods have resulted in 1,325 deaths and 12,703 people have been injured. Among these, 289 deaths
+ (139 Men, 41 Women, and 109 children) and 348 injuries (139 men, 79 Women, and 130 Children) were
+ reported from Khyber Pakhtunkhwa province.
+ • September 5th, 2022, around 1,688,005 houses were damaged (including 1128013 partially and 559,992
+ fully damaged). Among these, 87,772 homes (52527 partly and 35,245 fully damaged) were reported from
+ Khyber Pakhtunkhwa.
+
+ 5
+ Early Need Assessment- Nowshera, Charsadda, Swat, Tank and DI Khan Districts-Khyber Pakhtunkhwa
+
+ • As per the NDMA updated report, 5735 KM of road (1589 in KP) infrastructures have vanished, and 246
+ Bridges (84 in KP) are collapsed. A total of 750,481 livestock death reported, of which 20412 were
+ reported from Khyber Pakhtunkhwa.
+ • As of September 2022, Pakistan Monsoon Flood Situation report # 4 By OCHA, eight additional districts
+ declared ‘calamity hit’ by the Government of Pakistan, bringing the total to 80 districts in five provinces.
+ As of September 5th 2022, NDMA report, 17 districts in Khyber Pakhtunkhwa were Calamity Hit Notified.
+ The affected population reached 33,046,329 overall and 4,350,490 in Khyber Pakhtunkhwa.
+ • As of September 2022, Pakistan Monsoon Flood Situation report # 4 By OCHA, preliminary information
+ indicates significant damage to water, sanitation and hygiene (WASH) infrastructure. According to the
+ Initial estimates, 20 percent of water systems are damaged in KP, around 30 percent in Baluchistan, and
+ up to 50 per cent in the hardest hit areas of Sindh.
+ • The Provincial Disaster Management Authority (NDMA SITREP) had declared 17 districts in Khyber
+ Pakhtunkhwa as calamity-hit areas.
+ • As of September 6th 2022, Pakistan Floods 2022: Bi-Weekly Highlights - 2 - 06 September, a third of the
+ country is underwater, and 33 million people (15% of the population) have been affected, of which 6.6
+ million severely, by torrential rains and floods, raising the number of officially 'disaster-hit' districts to 81.
+ At least 636,940 displaced people are living in camps. At least 18,590 schools have been damaged, mainly
+ in Sindh province. Some 73% of affected households are estimated to have inadequate resources to buy
+ food. At least 1,460 health facilities have been affected, of which 432 are fully damaged, and 1,028 are
+ partially damaged. At least 660,120 people have reported various illnesses, mainly Diarrhea, skin
+ infections and acute respiratory diseases, at government-run medical camps in flood-affected areas since
+ July.
+ • According to the Deputy Commissioner of Nowshera, approximately 22,319 flood-affected people
+ live primarily in public schools and relief camps near different health facilities and communal places.
+ Similarly, as per the Deputy Commissioner of Charsadda, 183,000 people were flood affected in 08
+ Union Councils (Rapid Need Assessment- Khyber Pakhtunkhwa conducted by SHARP – September
+ 2022).
+
+The Early Needs Identification (ENI) exercise was conducted in five districts of Khyber Pakhtunkhwa province,
+including District Nowshera, Charsadda, Swat, Tank, and DI Khan. Primary data was collected from the key
+informants from the affected population. In these five highly affected districts of Khyber Pakhtunkhwa, the
+severity of damages was high and based on this, and these districts were chosen for the assessment.
+This ENI aims to provide a quick overview of the situation to identify the immediate and basic evolving needs of
+flood and heavy rainfall-affected populations. Therefore, the multi-sector assessment approach was adopted to
+identify the sector-wise needs and proprietaries of the target population. The ENI exercise was jointly conducted
+by PVDP, EPS and HEADS and IRC, having a solid footing in the province of Khyber Pakhtunkhwa. Furthermore,
+the IRC’s ENI report findings help to understand the impact of floods on vulnerable groups, including but not
+limited to women, adolescent girls, children, and persons with disabilities. It also helps to identify health,
+protection, WASH, shelter/NFI and other basic needs of affected populations in targeted districts/provinces.
+Therefore, specific objectives of the need assessment were.
+
+1. To assess the basic needs and priorities of affected communities in the five districts of Khyber Pakhtunkhwa
+ at the current time.
+2. To build a comprehensive response plan of action for affected populations through ENI and subsequent
+ evolving and detailed assessments.
+
+ 6
+ Early Need Assessment- Nowshera, Charsadda, Swat, Tank and DI Khan Districts-Khyber Pakhtunkhwa
+
+2.1. Demographic profile of districts
+
+As per 2017 census, Khyber Pakhtunkhwa had a population of 30,508,920 (24,773,492 rural and 5,735,428 Urban),
+of which 15,444,481 were males, 15,062,440 females and 1,999 transgenders. According to the 2017 census
+report, Charsadda district had a population of 1,610,960, of which 817,651were males and 793,298 females and
+11 were transgender. The rural population was 1,340,756 (83.22%) and urban 270,204 (16.77%). Nowshera
+district had a population of 1,520,995, of which 783,035 were males, 737,834 were females, and 126 were
+transgender. The rural population was 1,181,460 (77.68%) and urban 339,535 (22.32%). Similarly, the DI Khan
+district had a population of 1,625,088, of which 837,685 were males and 787,301 females and 102 Transgender
+people. The rural population was 1,264,870 (77.83%) and urban population was 360,218 (22.17%). Moreover, the
+Tank district had a population of 390,626, of which 200,100 were males, 190,499 were females, and 27 were
+transgender. The rural population was 343,562 (87.95%) and urban 47,064 (12.05%). While Swat district had a
+total population of 2,308,624, of which 1,171,947 were males, 1,136,544 were females, and 133 were
+transgender. The rural population was 1,612,803 (69.86%) and Urban population was 695,821 (30.14%).
+
+3. ASSESSMENT METHODOLOGY
+
+For primary information, the community were taken as a unit of measurement instead of the household or
+individual. A mixed data collection approach was adopted, generally the preferred option in such rapid
+assessments. The nature of the study design was exploratory and participatory, supported by qualitative and
+quantitative data gathered from primary and secondary sources. The data thus generated from the various
+sources were triangulated to identify the priority needs of the target population.
+
+The primary data was collected through key informant interviews. A purposive sampling approach was adopted
+for the site’s selection in the five districts of Khyber Pakhtunkhwa. The PVDP, EPS, and HEADS teams collected
+data from the field's key community respondents; some interviews with the INGOs and government
+representatives were telephonically conducted.
+
+Tool: In this exercise, specific questions were adapted from the Multi-Cluster/Sector Initial Rapid Assessment
+(MIRA)2 , RNI, and RNA-HST tools. A KII tool was developed and executed with the following categories of
+respondents.
+
+ 1. Desk review of secondary sources: All related information collected by the IRC, UN agencies, INGOs, NGOs
+ and government departments (NDMA, PDMA) were reviewed, and related information was triangulated
+ and added to the report.
+ 2. KIIs with the staff of stakeholders: This includes officials from INGO, NGOs, UN, and concerned
+ government authorities who have been engaged in flood-related interventions in these targeted districts
+ of Khyber Pakhtunkhwa province.
+ 3. KIIs at the community level: KIIs were conducted with key informants in the affected areas.
+
+ Districts Table-1 Key Informant interviews with
+ Community elders Government staff INGO, NGOs, UN staff Total
+ Nowshera 9 4 4 17
+ Charsadda 8 4 5 17
+ Swat 16 3 2 21
+ Tank 8 4 4 16
+
+2
+ MIRA is standard tool developed by Inter-Agency Standing Committee (IASC) to assess the humanitarian needs
+ 7
+ Early Need Assessment- Nowshera, Charsadda, Swat, Tank and DI Khan Districts-Khyber Pakhtunkhwa
+
+ DI Khan 8 4 4 16
+ Total 49 19 19 87
+
+Data collection team: 87 KIIs were conducted with stakeholders and key informants from communities, including
+women and men. The data collection team was gender-balanced, trained in data collection with ethical
+considerations, and aware of the local culture. A senior-level staff administered the KIIs tool for the stakeholders.
+
+Data Collection and Analysis: Informed consent was taken from the respondents. They explained the purpose of
+information collection, that this participation is voluntary, and that no assistance is guaranteed. Both remote and
+in-person data collection approaches were followed. The data was cleaned and analyzed district-wise and
+thematic-wise by using Excel PIVOT. Summary tables, graphs and charts were produced with an interpretation in
+the report.
+
+Secondary Data review:
+Various secondary data was also reviewed and received from different sources to inform the ENI. These reports
+provide a quick overview of the on-ground situation; mainly, these reports highlight damages and needs in
+general. In addition, however, the ENI exercise tried to explore the sectoral situation further. Therefore, the
+following reports were consulted during secondary data review and based on those, the following main damages
+and needs were summarized.
+ 1. Situation Report on Flood by NDMA
+ 2. Situation Report on Floods by PDMA
+Limitations:
+The first challenges were that in some of the areas, access was a more significant issue; therefore, some of the
+interviews were conducted telephonically. Similarly, some figures might change due to the evolving situation on
+the ground because, at this stage, respondents were reluctant to provide exact figures rather than estimated
+figures. Also, it was found that government institutions are still trying to capture data from the field on the precise
+damages to public and private infrastructure and services. Therefore, the situation will be more precise regarding
+field-level information in the coming days.
+
+4. STUDY FINDINGS
+
+4.1. Damages Information
+
+According to the National Disaster Management Authority (NDMA) Monsoon NDMA Situation Report on
+September 5th 2022, 1325 people died, and 12703 got injured in the country. In addition, around 1,688,005
+houses were damaged (including 559992 fully and 1128013 partially damaged) across the provinces. In addition,
+about 5735 KM of road infrastructures vanished, 246 Bridges collapsed, many shops were destroyed, and 750,481
+animals died. Table 2 below depicts country-level damages information extracted from NDMA Situation Report.
+
+ Table-2: Damages Information (Country level)
+ Province/ Region Calamity Hid Notified Affected Rescued Population in
+ Districts Population Population Camps
+ AJ&K 0 53,700 300 0
+ Baluchistan 32 9,182,616 600 7,000
+ GB 6 51,500 50 180
+ Khyber Pakhtunkhwa 17 4,350,490 69,775 69,902
+
+ 8
+ Early Need Assessment- Nowshera, Charsadda, Swat, Tank and DI Khan Districts-Khyber Pakhtunkhwa
+
+ Punjab 3 4,844,253 75,552 10,852
+ Sindh 23 14,563,770 23,554 549,006
+ Total 81 33,046,329 169,831 636,940
+
+The Khyber Pakhtunkhwa has been affected Table 3. Damages in Khyber Pakhtunkhwa
+by the heavy rainfall in Pakistan. The Damages Quantities
+Provincial Disaster Management Authority Deaths 289
+(PDMA) Khyber Pakhtunkhwa reported 289 Injured People 348
+Deaths and 348 severely injured. Around Houses Damaged 87772
+87,772 houses have been damaged. Road Damaged (KM) 1589
+Moreover, 1,589 KM of road infrastructures Bridges collapsed 84
+vanished, 84 Bridges collapsed, and 20,412 Livestock Died 20412
+livestock perished in the province.
+
+In addition, according to KIIs with Government Stakeholders, the overall summary of damages in the five districts
+is below. Around 209 primary water supply schemes/sources are damaged, 34 government schools are partially
+or fully damaged, about 77 health facilities are damaged partially or fully, 65% of houses are without electricity,
+and 51% of public transport is not functional. In addition, around 800 markets/shops are affected, and about 4175
+acres of agricultural crops are damaged. District-wise results are reflected in table 4 below.
+
+ Table 4. Damages in the focused 05 Districts
+ Parameters Charsadda DI Khan Nowshera Swat Tank Cumulative
+ # of water supply sources/schemes damaged 47 3 43 103 15 209
+ # of schools partially damaged 5 13 8 2 1 28
+ # of schools fully damaged 1 3 1 2 0 6
+ # of Health unit (RHC, THQ, DHQ, CD) partially 2 2 43 0 1 48
+ damaged
+ # of Health unit (RHC, THQ, DHQ, CD) fully 1 1 27 0 1 29
+ damaged
+ % of houses are without electricity supply due 70% 78% 62% 54% 54% 65%
+ to flood
+ % of public transport functional 61% 38% 44% 40% 55% 49%
+ # of markets /shops damaged 11 107 128 517 38 800
+ # of acres of crops damaged 193 77 3455 200 250 4175
+
+4.2. Assistance received
+
+ 9
+ Early Need Assessment- Nowshera, Charsadda, Swat, Tank and DI Khan Districts-Khyber Pakhtunkhwa
+
+Overall, 47% of the respondents
+ Graph 1. Has the community received any assistance?
+(lowest in Tank and Swat)
+reported that their respective 100%
+communities received relief 89%
+ 75% 75%
+assistance in flood situations 63%
+from different service 53%
+ 47%
+ 38%
+providers, including 25% 25%
+Government departments, UN 11%
+ 0%
+agencies, local and
+international NGOs, and other Charsadda DI Khan Nowshera Swat Tank Grand Total
+humanitarian organizations.
+ Yes No
+Graph 1 depicts district-wise
+results.
+
+Respondents who reported communities received relief assistance were further asked about the type of
+assistance communities received. The result shows that food was the topmost registered (73%) item that
+communities have received during flood emergencies, followed by water with 43% responses, clothes (35%) and
+hygiene kits (29%) responses. Similarly, communities also received health services, blankets, cooking utensils and
+tents, cash, water kits, fodder for their livestock and other items, including vaccination for livestock, fodder and
+plastic sheeting. Graph 2 indicates detailed results.
+
+ Graph 2. What have the community received?
+
+ Food 73%
+ Water 43%
+ Clothes 35%
+ Hygiene Kits 29%
+ Health services 24%
+ Blanket 16%
+ Cooking utencils 12%
+ Tents 10%
+ Voucher/Cash 10%
+ Water Kits 6%
+ Other 6%
+Fodder/Feed for livestock 4%
+
+Overall, 87% of the interviewed service providers, including Government and other organizations, reported that
+flood affected in surveyed districts received Food assistance, 61% reported water, 42% hygiene kits and tents,
+followed by clothes (32%), Blankets (26%, highest in DI Khan), and health services (21%). Similarly, other services
+were reported, including cooking utensils, fodder for livestock, and livestock vaccination, with less than 20%
+responses for each. In contrast, water kits, mosquito nets, cash vouchers, jerry cans and vaccination was
+mentioned by less than 10% of respondents for each.
+
+ 10
+ Early Need Assessment- Nowshera, Charsadda, Swat, Tank and DI Khan Districts-Khyber Pakhtunkhwa
+
+4.3. Access to information
+
+ According to community key informants, 49% of the population does not have or has minimal access to
+information, backed by multiple reasons. District-wise results are given in table 5.
+
+Similarly, as per the Key Informants from the Government and other stakeholders, 55% of the people don’t have
+access to information in the current situation. The situation was reported comparatively more critical in Nowshera
+and Swat districts.
+
+Significant barriers in communications were: weak signals of specific mobile networks reported by 71% of the
+respondents, followed by no internet (59%), unavailability of TV or no use of TV due to no electricity (53%), cellular
+service dysconnectivity and social network breakup due to floods. District-wise details are given in graph 3.
+
+ Graph 3. What are the main barriers in communication/accessing information
+ Cumulative 37% 59% 20% 71% 53%
+ Tank 13% 13% 13% 38% 13%
+ Swat 50% 100% 56% 100% 100%
+ Nowshera 67% 89% 67%
+ DI Khan 75% 38% 50%
+ Charsadda 38% 38% 50% 38%
+
+ Cellular service discontinuity Not internet
+ Social network break up Weak signals of certain mobile companies
+ No TV due to electricity
+
+Graph 4 indicates people like to receive information about weather/flood updates, followed by information
+related to relief assistance, health services,
+ Table 5. % of population does not have access to information
+Cash assistance and clean drinking water.
+ District KII with community KII with Govt./NGO/INGO
+As shown in graph 5, mobile was the topmost Charsadda 25% 53%
+ DI Khan 40% 43%
+preferred source of information in the target
+ Nowshera 44% 64%
+districts, with 49% of responses from
+ Swat 66% 70%
+ Tank 50% 52%
+ Graph 5. What are the preferred sources of information?
+ Cumulative 49% 55%
+
+ 49%
+
+ Graph 4. What type of information would you like to receive in
+ current crisis?
+ 16% Weather Updates 63%
+ 12% 12% 12%
+ Relief assistance 8% 6% 49%
+ 2%
+ Health services 31%
+
+ Mobile Government Cash assistance
+ Neighbour Community Social 12%
+ Worker TV NGO Rep Radio
+ Department meeting
+ Clean drinking water 10%
+ 11
+ Early Need Assessment- Nowshera, Charsadda, Swat, Tank and DI Khan Districts-Khyber Pakhtunkhwa
+
+community key informants. People also chose to receive information from Govt. departments, Neighbors,
+community meetings, social workers, TV, NGO representatives and radio.
+
+4.4. Safety during the current situation
+Regarding safety, 43% of the sampled respondents reported that in the current situation, community members
+are not at all feeling safe or not so safe, and 37% were of the view that the community is feeling relatively safe. In
+comparison, 18% reported that the community felt safe in the current situation. As shown in the graph below, in
+districts Charsadda and Peshawar, most respondents said that people are safe or relatively safe, while in other
+districts situation is comparatively worse. Details are given in graph 6.
+
+ Graph 6. Do members of your community feel safe during these situation
+
+ Very safe relatively safe Not at all safe Not so safe Don’t Know
+ 88%
+
+ 67% 69%
+ 63%
+ 50%
+ 38% 37% 33%
+ 25% 22% 19% 18%
+ 13% 13% 13% 11% 13% 10%
+ 2%
+
+ Charsadda DI Khan Nowshera Swat Tank Cumulative
+
+Respondents who reported not feeling safe were further probed for the reason; 55% said that they are feeling
+not safe because of environmental risks or dangers, including heavy rainfall, debris and standing water
+everywhere; 8% mentioned community conflicts, followed by violence risk (4%). Respondents also highlighted
+other reasons, including harassment, life threats, theft, and fights. (Graph 7).
+
+ Graph 7. If not feeling safe, why?
+
+ Environmental risks/dangers 55%
+ Community conflict 8%
+ Voilence 4%
+ Harrasment 2%
+ Threats 2%
+ Theft 2%
+ Fights 2%
+
+4.5. Availability of basic services
+
+Respondents were asked about the percentage of the population in their communities having access to essential
+services. On average, only 44% population have access to food and livelihood, 44% to health services, 35% to
+shelters/housing, followed by mobile networks (33%), Women protection (32%), Child protection (29%), WASH
+services (29%), and education (26%). While hygiene supplies, including MHM, information services, legal
+assistance and MHPSS were the least accessible services to the population, as indicated in table 6.
+
+ 12
+ Early Need Assessment- Nowshera, Charsadda, Swat, Tank and DI Khan Districts-Khyber Pakhtunkhwa
+
+ Table 6. % of the population have access to essential services
+ Basic services Charsadda DI Khan Nowshera Swat Tank Cumulative
+ Food and livelihoods 24% 82% 26% 34% 66% 44%
+ Health 55% 38% 46% 31% 61% 44%
+ Shelter/housing 46% 43% 9% 32% 49% 35%
+ Mobile Networks 11% 86% 10% 26% 42% 33%
+ women protection 38% 88% 13% 0% 52% 32%
+ Child protection 34% 96% 1% 0% 46% 29%
+ Water and sanitation 18% 65% 9% 20% 43% 29%
+ Education 20% 1% 53% 4% 69% 26%
+ Hygiene supplies 5% 54% 15% 18% 8% 19%
+ Information services 1% 63% 3% 3% 34% 17%
+ legal assistance 0% 41% 1% 0% 57% 16%
+ Mental health and psychosocial support 0% 74% 0% 0% 19% 15%
+
+According to key informants from government and NGOs staff, overall, 58% of the population have access to
+mobile networks, 55% have access to health services, followed by food and livelihood (53%), women's protection
+services (45%), and shelter and child protection (41%, for each).
+
+Graph 8 reflects that Graph 8. What are reasons for No/Low Access ?
+discontinuity of services due to
+floods, unavailability, no safe Services are discontinued 43%
+access, low affordability, service Service not available 18%
+non-inclusiveness, and Service not safely… 14%
+ Inability to pay for the… 12%
+restrictions on movements were
+ Restriction of movement 10%
+the main reasons being reported Non-inclusive services 2%
+for low or no access to the
+mentioned services.
+
+4.6. Priority Needs
+
+ Table 7. What are the top three needs of your community right now?
+ Needs Charsadda DI Khan Nowshera Swat Tank Cumulative
+ Food 88% 38% 67% 100% 75% 78%
+ Shelter 100% 25% 0% 69% 88% 57%
+ Health 38% 88% 100% 6% 0% 41%
+ Cash 50% 100% 22% 19% 25% 39%
+ WASH 38% 0% 44% 56% 25% 37%
+ NFIs 0% 0% 0% 69% 63% 33%
+ Education 13% 100% 44% 0% 0% 27%
+ MHPSS 0% 38% 22% 0% 0% 10%
+ Medical Supplies and aid for livestock 13% 0% 0% 13% 13% 8%
+ Protection 0% 13% 33% 0% 0% 8%
+Food and shelter were reported as the topmost priority needs, followed by health services, cash assistance, water
+and sanitation, non-food items including menstrual hygiene, education, mental health and psychosocial support
+and medical supplies for livestock. Table 7 depicts district-wise results.
+
+ 13
+ Early Need Assessment- Nowshera, Charsadda, Swat, Tank and DI Khan Districts-Khyber Pakhtunkhwa
+
+The needs were also identified by the key informants from Government and NOGs staff. The summary is given in
+below table 8.
+
+ Table-8. What are the top three needs of your community right now?
+ Priority Needs Charsadda DI Khan Nowshera Swat Tank Cumulative
+ Food 78% 13% 25% 60% 63% 47%
+ Cash 11% 100% 38% 60% 25% 45%
+ WASH 56% 0% 38% 40% 25% 32%
+ Health 44% 0% 63% 0% 25% 29%
+ Education 11% 100% 25% 0% 0% 29%
+ Shelter 11% 0% 25% 40% 63% 26%
+ Shelter 0% 75% 0% 0% 38% 24%
+ Livelihood 22% 0% 38% 80% 0% 24%
+
+4.7. Vulnerable Groups
+It is reported that pregnant and
+ Graph 9. Ideintfy most vulnerable groups in communities
+lactating women are highly
+vulnerable, as reported by 84% of 84%
+ 67%
+respondents, followed by the person
+ 43% 37%
+with disabilities, women and
+ 12% 6% 6%
+adolescent girls, critical illness,
+persons with chronic illness and
+ Pregnant/ PWDs Women and Persons Persons Religious Children 5 -
+mental health issues, religious lactating adolescent with critical with mental minorities 17
+minority groups and children of age 5 women girls illness health
+to 17 years. issues
+Graph 9 reflects detailed results.
+4.8. Shelter
+The respondents from the target districts were probed about the main types of shelter used in their communities
+by the people to live in during the current situation. They opted for multiple options in each district. In district
+Charsadda, the top two reported shelter types were tents and houses. Most people live in damaged houses and
+improvised shelters made of salvaged construction materials in the district DI Khan. In Nowshera, people live in
+tents and houses. In Swat, damaged houses and buildings used as collective accommodation were heightened by
+the majority of the respondents. Furthermore, in Tank, major shelter types reported include damaged houses and
+tents. Below, table 9 depicts detailed results.
+
+ Table 9. What are the main types of shelter people from your community live in
+ Shelter types Charsadda DI Khan Nowshera Swat Tank Cumulative
+ Living in damaged houses 13% 50% 44% 56% 88% 51%
+ Tents 100% 38% 67% 13% 75% 51%
+ House 38% 100% 67% 19% 50% 49%
+ Buildings used as collective accommodation 0% 0% 33% 50% 0% 22%
+ Improvised shelter (e.g., made from salvaged 0% 50% 0% 19% 38% 20%
+ construction materials, etc.)
+ Planned temporary or transitional shelter other 0% 38% 0% 19% 13% 14%
+ than tents (e.g., made from distributed items
+ No Shelter 0% 0% 0% 0% 0% 0%
+ 14
+ Early Need Assessment- Nowshera, Charsadda, Swat, Tank and DI Khan Districts-Khyber Pakhtunkhwa
+
+The main concerns related to shelter needs were: lacking essential household items, unavailability of shelters,
+inhabitable houses, overcrowded shelters, unavailability of repair/construction material and land issues.
+
+ Graph 10. What are the main concerns with meeting shelter needs
+ 65%
+ 57%
+ 49%
+ 43%
+
+ 22% 20%
+ 14%
+
+ People are lacking There is no shelter Homes are so Shelter are over Skills to Potential Building materials
+ basic household damaged that crowded repair/build grievances on land to repair/build
+ items they are shelter are issues shelter are
+ inhabitable unavailable unavailable
+
+Key informants from the community mentioned their most immediate needs related to the shelter were: tents
+were highlighted by an overall 71% of the key informants, followed by cash assistance accounted for 63% response
+rate, Tarpaulins (39%), Shelter repair (35%), GI sheets (18%) and plastic sheeting (10%). Table 10 depicts district-
+wise results.
+
+ Table 10. Based on the current situation, please identify your most immediate need for shelter
+ Needs Charsadda DI Khan Nowshera Swat Tank Cumulative
+ Tents 75% 100% 56% 63% 75% 71%
+ Cash 50% 100% 33% 75% 50% 63%
+ Tarpaulins 13% 0% 33% 88% 13% 39%
+ Shelter repair 13% 50% 33% 38% 38% 35%
+ GI sheet 0% 0% 0% 56% 0% 18%
+ Plastic sheeting 38% 0% 22% 0% 0% 10%
+
+4.9. Food and Livelihood
+Overall, 48% of the respondents (highest in Nowshera and Tank) reported the accessibility of the markets.
+Similarly, 49% of respondents from communities said that markets are functional. Details are given in graph 11
+below.
+
+ Graph 11. Are markets accessible and functional (%Yes)
+ 89% 86% 88%
+ 63% 67%
+ 50% 49%
+ 38% 48%
+ 25%
+ 13%
+ 0%
+
+ Charsadda DI Khan Nowshera Swat Tank Cumulative
+
+ Accessible Functional
+
+Respondents who reported non-functionality of the markets were further probed for the reasons; 70% of
+respondents among them (highest in Charsadda and Swat) shared that local markets are disconnected from the
+central market, while the remaining 30% (Highest in Tank) reported that the markets are submerged under flood
+
+ 15
+ Early Need Assessment- Nowshera, Charsadda, Swat, Tank and DI Khan Districts-Khyber Pakhtunkhwa
+
+water. According to key informants from Government and NGO staff, 53% of markets are accessible, while the
+remaining 47% reported that markets are not accessible in the given context.
+As reflected in table 11, overall, 33% of respondents reported that markets have sufficient supplies of essential
+commodities. However, 36% of the respondents also shared that food items are not affordable.
+ Table 11. Supplies in market and food items affordability
+ Districts % of markets with sufficient supplies % of people with no affordability
+ of essential commodities
+ Charsadda 42% 75%
+ DI Khan 12% 0%
+ Nowshera 31% 11%
+ Swat 26% 27%
+ Tank 61% 86%
+ Cumulative 33% 36%
+Table 12 indicates concerns about accessing the local markets. Overall, 45% of critical informants of local
+communities reported the prices in the market as very high, 45% said that shops are damaged, 31% reported that
+people don’t have money to shop, and 22% reported unavailability of commodities in the market. In comparison,
+4% said the theft and snatching in the markets.
+ Table 12. Concerns about accessing the local market
+ Charsadda DI Khan Nowshera Swat Tank Cumulative
+ Very highly priced 0% 38% 33% 56% 88% 45%
+ Shops damaged 50% 100% 0% 63% 0% 45%
+ Don’t have money 0% 63% 0% 63% 0% 31%
+ Commodities not available 0% 25% 22% 31% 25% 22%
+ Theft/snatching in market 0% 25% 0% 0% 0% 4%
+Overall, 75% of respondents (highest in all Charsadda, DI Khan, Swat and Tank) reported that the affected people
+face problems getting sufficient food for their families. Below graph 12 shows detailed district-wise results.
+
+ Graph 12. Do people have problem in getting sufficient food?
+ 88% 87% 88%
+ 75% 75%
+ 67%
+
+ 33%
+ 25% 21%
+ 13% 13% 13%
+ 0% 0% 0% 0% 0% 4%
+
+ Charsadda DI Khan Nowshera Swat Tank Cumulative
+
+ Yes No Don’t Know
+
+Regarding the primary food sources in the current situation, 55% of respondents opted for Humanitarian
+assistance as a major source. In addition, 45% reported local markets, while 10% reported subsistence production.
+The district-wise details are given in below table 13.
+
+ 16
+ Early Need Assessment- Nowshera, Charsadda, Swat, Tank and DI Khan Districts-Khyber Pakhtunkhwa
+
+ Table 13. Primary sources of food in the community
+ Charsadda DI Khan Nowshera Swat Tank Cumulative
+ Subsistence production 13% 25% 11% 6% 0% 10%
+ Local market 13% 100% 11% 50% 50% 45%
+ Humanitarian assistance 100% 0% 78% 44% 63% 55%
+
+Most of the respondents across the districts reported severe problems in their communities because people don’t
+have enough income, money, and resources to live in the current situation.
+Regarding traditional main sources of income by most communities, the respondents reported agriculture, small
+business/shop, skills to repair/build, Livestock, Livelihood and Food as primary sources. (Table 14)
+ Table 14. Traditional primary sources of income
+ Sources Charsadda DI Khan Nowshera Swat Tank Cumulative
+ Agriculture 38% 100% 67% 100% 63% 78%
+ Daily wage 88% 25% 67% 56% 100% 65%
+ Small business/Shop 25% 50% 22% 81% 0% 43%
+ Skills to repair/build 13% 75% 33% 6% 50% 31%
+ Livestock 13% 0% 44% 44% 0% 24%
+ Livelihood 63% 0% 11% 6% 38% 20%
+ Food 0% 0% 0% 19% 0% 6%
+
+Overall, 57% of the respondents highlighted Cash assistance as their immediate need, and 49% went with food
+items, followed by shelters, Non-food items, Livelihood sources and others, as depicted in graph 13 below.
+
+ Graph 13. What immediate support Community need to meet their needs
+ 57%
+ 49%
+
+ 29% 27%
+ 16% 14%
+ 6%
+
+ Cash Food Shelter NFIs Livelihood Health services WASH
+
+Similarly, community key informants believed that their communities need livelihood sources, shelter
+reconstruction, health services, food and cash assistance, Education and WASH services. A few respondents from
+district Tank also highlighted disaster-resilient infrastructures to recover from the devastating situation of current
+crises. For district-wise results, see table 15 below.
+
+ Table 15. Support needed to recover
+ Required support Charsadda DI Khan Nowshera Swat Tank Cumulative
+ Livelihood sources 0% 0% 22% 75% 25% 33%
+ Shelter/house reconstruction 13% 13% 13% 50% 38% 29%
+ Health services 13% 38% 100% 6% 0% 27%
+ Food 0% 50% 13% 0% 0% 10%
+ Cash 38% 13% 0% 6% 0% 10%
+ Education 0% 50% 0% 0% 0% 8%
+ WASH 0% 0% 0% 6% 13% 4%
+ Disaster resilient Infrastructure 0% 0% 0% 0% 13% 2%
+
+ 17
+ Early Need Assessment- Nowshera, Charsadda, Swat, Tank and DI Khan Districts-Khyber Pakhtunkhwa
+
+4.10. Health
+
+According to KIIs with government stakeholders, around 72 HFs are damaged in the mentioned five districts (2 in
+Charsadda, 1 in DI Khan, more than 60 in Nowshera, and 1 in district Swat. Around 80% to 90% of HFs are without
+basic medical supplies in assessed districts.
+
+In Charsadda and Nowshera, people usually access BHU, dispensary, medical camp or DHQ. In district DI Khan
+mainly people access medical camps or dispensaries, while some respondents also mentioned BHUs. In Swat,
+most people were reported accessing dispensaries; however, some responses were also received for BHU, THQ
+and RHC. Similarly, in Tank, BHUs and dispensaries were in people access; however, few responses were also
+obtained for DHQ, THQ, RHC and medical camps.
+
+Regarding the availability of
+ Graph 14. Are the facilities have required services ?
+facilities, 71% of respondents
+stated that the existing health 100%
+facilities have the required 88%
+ 75% 78%
+services. However, the KIIs 67% 71%
+with government staff
+informed that 66% of health 33%
+ 25% 29%
+facilities do not have the 22%
+ 13%
+necessary assistance. 0%
+According to communities and
+ Charsadda DI Khan Nowshera Swat Tank Cumulative
+health officials, the health
+services situation is worst in Yes No
+the DI Khan district. District-
+wise results are shown in graph 14.
+
+Health Concerns
+
+According to KIIs with communities and Government and NGO stakeholders, Skin infection and Diarrhea are the
+primary health concern, followed by hypertension, Malaria/Dengue, and maternal and child health issues. Other
+gestor-intestinal problems and respiratory issues were also reported. Below table 16 show the district-wise status
+of health concerns in the current scenario in these districts.
+
+ Table 16. Main health concerns
+ Health concerns Charsadda DI Khan Nowshera Swat Tank Cumulative
+ Skin infections (scabies) 100% 63% 67% 69% 75% 73%
+ Diarrhea 38% 25% 78% 100% 63% 67%
+ Hypertension 13% 25% 11% 75% 0% 33%
+ Malaria/dengue 25% 0% 56% 50% 13% 33%
+ Maternal and child health issues 25% 13% 33% 38% 25% 29%
+ Other gastrointestinal illnesses 0% 13% 11% 63% 13% 27%
+ Respiratory infection 0% 50% 0% 31% 13% 20%
+
+To assess the severity and rise in different health concerns due to flood situations, both communities and govt
+respondents reported a significant increase in various diseases, particularly skin infection and Diarrhea. In
+addition, high fever, malaria, cough, eye infections, injuries and dengue were also reported to increase due to the
+flood.
+
+ 18
+ Early Need Assessment- Nowshera, Charsadda, Swat, Tank and DI Khan Districts-Khyber Pakhtunkhwa
+
+ The table shows the per cent of respondents who reported an increase in these diseases. The below table 17
+shows the district-wise analysis of diseases prevalence in comparison with before the crisis
+
+ Table 17. Is there a higher number than usual of the following symptoms/diseases?
+ Symptoms/diseases Charsadda DI Khan Nowshera Swat Tank Cumulative
+ Skin infections (scabies) 88% 88% 67% 63% 88% 76%
+ Diarrhea 25% 63% 44% 94% 75% 65%
+ Very high fever (cold fever) 88% 75% 78% 6% 0% 43%
+ Malaria 0% 88% 0% 56% 13% 35%
+ Cough or difficulty breathing 38% 88% 0% 31% 0% 31%
+ Eye infection 0% 38% 33% 13% 13% 18%
+ Injuries 0% 50% 0% 6% 13% 12%
+ Dengue 0% 0% 22% 13% 13% 10%
+Regarding the availability of staff and medicines at health facilities, 97% of community Key Informants and 67%
+of Government and NGO respondents reported that these are inadequate. However, only 3% of community and
+22% of government key informants shared that only basic-level facilities are available. The district-wise analysis
+and comparison are given in table 18.
+
+ Table 18. Availability of staff and medicines in health facilities
+ Status Charsadda DI Khan Nowshera Swat Tank Cumulative
+ Adequate 13% 0% 0% 0% 25% 6%
+ Basic 88% 75% 78% 6% 75% 55%
+ Inadequate 0% 25% 22% 94% 0% 39%
+
+Results from KII with Govt. and other stakeholders indicated almost the same results. 55% of the respondents
+reported that basic level staff and medicines are available at Health facilities. However, 37% of the staff and
+medicines are inadequate, while only 8% reported it as adequate.
+
+Problems regarding general physical health:
+
+Both groups of key informants reported the poor physical health of the communities. 73% of community and 82%
+of government key informants reported community problems regarding general physical health. The district-wise
+details are shown in graph 15.
+
+ Graph 15. Are there problems within your community regarding physical health
+
+ 100%
+ 81% 75% 73%
+ 63% 63%
+ 38%
+ 25% 18%
+ 13% 6% 13% 13% 13% 8%
+ 0% 0% 0%
+
+ Charsadda DI Khan Nowshera Swat Tank Cumulative
+ Yes No Don’t Know
+
+Regarding the availability of pregnancy and childbirth-related services, 20% of community and 32% of
+government/NGO key informants reported that these services are available. In comparison, around 80% of
+
+ 19
+ Early Need Assessment- Nowshera, Charsadda, Swat, Tank and DI Khan Districts-Khyber Pakhtunkhwa
+
+community key informants and 57% of Govt./NGO/INGO key informants mentioned the unavailability of these
+services. The district-wise comparison is given in below table 19.
+
+ Table 19. Are the services related to pregnancy and childbirth easily available in your community? (Yes%)
+ Charsadda DI Khan Nowshera Swat Tank Cumulative
+KII with community focal person 50% 13% 0% 6% 50% 20%
+KII with Govt. officials and NGO/INGO 33% 63% 25% 25% 13% 32%
+
+The community key informants reported the immediate support they needed w.r.t health in their areas to meet
+their health needs. These include transportation support, adequate supplies of medicines, followed by trained
+staff and 24/7 services. The district-wise analysis is given in below table 20.
+
+ Table 20. Immediate support Needed
+ Need Charsadda DI Khan Nowshera Swat Tank Cumulative
+ Transport 100% 100% 56% 81% 0% 69%
+ Adequate medicines and supplies 63% 38% 33% 94% 25% 57%
+ Trained Staff 13% 13% 67% 94% 25% 51%
+ 24/7 service 88% 25% 100% 19% 13% 45%
+
+The key informants from government stakeholders and NGOs/INGOs staff also identified the exact needs
+mentioned by the community. Table 21 depicts the district-wise analysis of needs identified by community key
+informants.
+
+ Table-21: Immediate Support needed
+ Needs Charsadda DI Khan Nowshera Swat Tank Cumulative
+ Trained Staff 67% 13% 100% 80% 25% 55%
+ 24/7 service 78% 0% 100% 60% 13% 50%
+ Transport 56% 100% 50% 60% 0% 53%
+ Adequate medicines and supplies 100% 13% 75% 100% 75% 71%
+
+Flood crises impact health services
+
+Regarding the impact of flood disasters on the quality of health services, 33% of community key informants
+reported that services have deteriorated due to crises. In addition, 33% reported frequent stockouts of essential
+medicines and commodities at health facilities, and 27% said services have become inaccessible due to increased
+patient load. The remaining 14% reported no change at all. Below table 22 shows the district-wise analysis.
+
+ Table 22. Impact on the quality of health services since the crisis
+ Impacts on Health Services Charsadda DI Khan Nowshera Swat Tank Cumulative
+ The quality of services has deteriorated 13% 25% 11% 75% 0% 33%
+ Frequent stock out of essential medicines and 63% 63% 56% 6% 0% 33%
+ commodities at health facilities
+ Health services have become inaccessible due to 13% 63% 11% 25% 25% 27%
+ increased patient loads in hospitals
+ It is the same as before the disaster 25% 0% 22% 6% 25% 14%
+
+The Government and NGOs/INGOs key informants shared the same impact as the community key informants
+mentioned. The district-wise comparison is given in below table 23.
+
+ 20
+ Early Need Assessment- Nowshera, Charsadda, Swat, Tank and DI Khan Districts-Khyber Pakhtunkhwa
+
+ Table 23. Has any impact on the quality of health services since the crisis?
+ Charsadda DI Khan Nowshera Swat Tank Cumulative
+ Frequent stock out of essential medicines 44% 88% 25% 40% 13% 42%
+ and commodities at health facilities
+ Health services have become inaccessible 0% 75% 0% 40% 75% 37%
+ due to increased patient loads in hospitals
+ The quality of services has deteriorated 44% 25% 25% 40% 25% 32%
+ It is the same as before the disaster 0% 0% 13% 20% 13% 8%
+
+4.11. WASH
+According to the community key informants, 65% of people don’t have access to clean drinking water in their
+communities. The situation was worst in all districts, specifically in Nowshera, Tank and Swat. The government
+and NGO key informants reported more than half the population, 66% (50% in Charsadda, 75% in DI khan, 73% in
+Nowshera, 70% in district Swat, and 66% in Tank), have no access to clean drinking water. Table 24 shows the
+average percentage of people who reported having no access to clean drinking water.
+
+ Table 24. Key Informants Reported No Access to Clean Drinking Water
+ Districts Community Key Informants Govt/ NGOs Key Informants
+ Charsadda 39% 50%
+ DI Khan 49% 75%
+ Nowshera 80% 73%
+ Swat 78% 70%
+ Tank 66% 66%
+ Cumulative 65% 66%
+
+Access to Basic Hygiene Facilities
+
+The community key informants were further probed about the percentage of the population in their areas who
+do not have sufficient water, basic hygiene supplies, difficulties to women and girls in accessing toilets, and people
+who don’t have access to toilet facilities. The data shows that, overall, 54% of people don’t have access to
+sufficient water. In addition, 51% of women and girls face difficulties accessing latrine facilities (significantly when
+houses are damaged and if people are displaced), and 52% of the population does not have access to basic hygiene
+supplies. In comparison, 42% have no access to a toilet facility. The analysis of community-based KIIs is
+summarized in the below table.
+
+ Indicators Charsadda DI Khan Nowshera Swat Tank Cumulative
+ % of people do not have access to sufficient 51% 20% 72% 61% 55% 54%
+ water
+ % of women and girls face difficulties in safely 46% 77% 53% 40% 46% 51%
+ accessing toilets
+ % of people do not have access to toilet facility 56% 36% 35% 50% 28% 42%
+ % of people without basic hygiene supplies 34% 43% 69% 57% 50% 52%
+
+If we see the analysis of KIIs with Government and NGO staff, the data depict almost the same picture (as per the
+table below).
+
+ Indicators Charsadda DI Khan Nowshera Swat Tank Cumulative
+ % of people do not have access to sufficient 51% 52% 62% 73% 53% 57%
+ water
+ % of people without basic hygiene supplies 55% 46% 51% 48% 58% 52%
+ 21
+ Early Need Assessment- Nowshera, Charsadda, Swat, Tank and DI Khan Districts-Khyber Pakhtunkhwa
+
+ % of women and girls face difficulties in safely 73% 84% 54% 40% 48% 62%
+ accessing toilets (especially when houses are
+ damaged and if people are displaced)
+ % of people do not have access to a toilet facility 67% 53% 54% 41% 36% 51%
+
+Women and Girls' Access to Menstrual Hygiene Management Supplies
+
+Regarding women and girls' dignified access to menstrual hygiene-related supplies, 65% of community Key
+Informants from all districts reported that there is no access for women and girls to any menstrual hygiene
+supplies in the current disastrous situation. While the Key informants from Government and NGO staff reported
+that women and girls only had some access to hygiene supplies in districts Charsadda and Nowshera. (Table 25)
+
+ Table 25. % of women and girls have dignified access to hygiene supplies
+ Key Informants Charsadda DI Khan Nowshera Swat Tank Cumulative
+ Community Key Informants 38% 0% 22% 19% 13% 18%
+ Key Informants from Govt./ NGOs 56% 0% 75% 0% 0% 29%
+
+Problems due to difficulties in hygiene maintenance
+
+The Key Informants from communities were probed about a severe problem because it is difficult for people to
+keep clean; for example, there is not enough soap, water, hygiene/dignity items or a suitable place to wash. 76%
+of Key Informants from communities and 87% from Govt./NGO staff reported a problem due to the unavailability
+of mentioned facilities. (Table 26)
+
+ Table 26. Is there a severe problem in your community because it is difficult for people to keep clean?
+ Key Informants Charsadda DI Khan Nowshera Swat Tank Cumulative
+ Community Key Informants 38% 75% 89% 94% 63% 76%
+ Key Informants from Govt./ NGOs 89% 100% 75% 80% 88% 87%
+
+4.12. Mental Health and Psychosocial Support:
+Overall, 52% of respondents reported that
+ Graph 16. % of population Psychological trauma,
+people in their community feel distressed due
+ stress, and anxiety
+to current crises in their area.
+Graph 16 reflects district-wise results. 70% 67%
+ 55% 51% 52%
+Further, respondents were asked to share
+their reasons for distress. Most of them (80%) 1%
+reported property loss as the fundamental Charsadda DI Khan Nowshera Swat Tank Cumulative
+reason for distress in the community. In
+addition, 65% reported a lack of access to essential services followed by loss of livelihood sources (55%), loss of
+valuables (43%), safety issues (22%), the prevalence of violence (16%) and other reasons including lack of
+information, and harassment, etc.
+ Table-27: What are the common reasons for stress?
+ Reasons Charsadda DI Khan Nowshera Swat Tank Cumulative
+ Property loss 75% 38% 78% 94% 100% 80%
+ Lack of access to essential services such as 63% 88% 44% 94% 13% 65%
+ health, education, livelihoods, shelter etc.
+ Loss of livelihood sources (crops, shops, etc.) 88% 0% 22% 94% 38% 55%
+ Loss of valuables 13% 25% 11% 63% 88% 43%
+ 22
+ Early Need Assessment- Nowshera, Charsadda, Swat, Tank and DI Khan Districts-Khyber Pakhtunkhwa
+
+ Safety issue 13% 25% 56% 6% 25% 22%
+ Violence 0% 88% 0% 6% 0% 16%
+ Lack of information 0% 13% 11% 31% 13% 16%
+ Harassment/security issues 0% 25% 0% 6% 0% 6%
+
+4.13. Positive and Negative Coping Mechanism Adopted by Affected Population
+
+Movement/shifting to relatives was reported as the topmost positive coping mechanism or positive aspect of the
+current crises in the community reported by 51% of the key informants from the community. In addition, 31%
+reported social suppo

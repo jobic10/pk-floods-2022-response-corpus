@@ -154,4 +154,934 @@ Figure 5: Most Vulnerable Districts - Cyclone ..................................
 Figure 6: Most Vulnerable Districts - Tsunami ................................................................. 5
 Figure 7: WASH Situation in Pakistan as per National Nutrition Survey 2018 ............... 6
 Figure 8: Humanitarian Principles..................................................................................... 7
-Figure 9: Key Disaster Management Structure in Pak
+Figure 9: Key Disaster Management Structure in Pakistan ............................................ 11
+Figure 10: WASH Cluster Stakeholders Role related to Coordination .......................... 21
+Figure 11: Type of Assessments and Timeframe ............................................................. 26
+Figure 12: SPHERE Guidelines on Differences in Rural vs Urban Settings .................. 28
+
+List of Photos
+
+Photo 1 – Communal Latrines Provided in TDP Camps in Pakistan ............................. 31
+
+ vi | P a g e
+Executive Summary
+
+Major disaster events like floods, earthquakes, droughts, landslides, avalanches, cyclones etc.
+occurred in Pakistan in different periods. The effect of disasters on Water, Sanitation and
+Hygiene (WASH) infrastructure is huge as the affected communities are left without basic
+WASH services due to disasters. The primary purpose of this WASH guideline document is
+to help National Disaster Management Authority (NDMA) and other actors carry out
+coherent, informed, responsible and integrated humanitarian actions. The WASH guidelines
+are developed in line with various NDMA guiding documents, UNICEF Core Commitments
+for Children and SPHERE guidelines.
+
+WASH sector is not a stand-alone sector. It has linkages with other service delivery and cross
+cutting sectors. Therefore, it is important to consider those cross cutting linkages when comes
+to programming and field implementation. Broadly, these cross cutting themes are Disaster
+Risk Reduction, Gender and Environment etc. This will help ensure that vulnerable
+population is not left behind and their needs are addressed with priority.
+
+The report also covers national disaster management institutional and regulatory framework,
+overall water and sanitation institutional and regulatory framework in the context of Pakistan.
+Disaster management has significantly advanced at the government level aftermath of
+earthquake in 2005. Legislations have been passed to establish institutions at national and
+provincial level like NDMA at federal level and Provincial /State /Gilgit Baltistan Disaster
+Management Authorities (P/SDMAs) at provincial/regional level. Similarly, the District
+Disaster Management Authorities (DDMAs) are established at the district level for
+responding to disasters at local / field level. The DDMAs act as the district planning;
+coordinating and implementing body for disaster management whereas NDMA and PDMA
+provide overarching policies, guideline and coordination.
+
+After the 18th Constitutional Amendment the, water and sanitation is the domain of Ministry
+of Climate Change. It provides overarching national level policies and strategies. However,
+after the 18th Constitutional Amendment, the provinces have the primary responsibility to
+formulate strategies and policies as per their own needs and circumstances. At provincial
+level, Water and Sanitation Agencies (WASAs) or Water and Sanitation Services Companies
+(WSSCs) are present in large cities / towns of the country; and are responsible for provision
+of water, sanitation and solid waste management services. In all other areas, Municipal
+Administrations (TMAs) managed water supply and sanitation operations in small and
+medium-sized cities. In many instances the Operation and Management (O&M) of Water
+Supply Schemes (WSS) is handed over to the TMAs after construction by Public Health
+Engineering Departments (PHEDs).
+
+At the time of unfortunate disasters, the humanitarian community, with the support and
+assistance from government at national and provincial level, quickly responds to the
+humanitarian needs on ground. This coordination between the government and humanitarian
+partners is effectively done through humanitarian cluster approach.
+
+This guideline document also covers overall disaster preparedness specifically WASH sector
+preparedness status and needs. The disaster preparedness enhances the capacity of the
+institutions and strengthens the coordination mechanism in terms of planning and service
+delivery. Moreover, the disaster WASH preparedness includes a contingency plan. It aims to
+prepare an organization to respond well to a disaster and its potential humanitarian impact.
+The goal of the disaster WASH preparedness is to build resilience, preparation, and reinforce
+
+ vii | P a g e
+the coping capacity of local WASH actors. The national WASH coordination structures
+operating under the lead from NDMA and support from UNICEF ensure preparedness to
+respond to any disaster within the country. This guideline also covers topics related to WASH
+assessment for disaster response, roles and responsibility of stakeholders in disaster response,
+information management and rolling out implementation of disaster response guidelines etc.
+
+The WASH guideline document covers aspects related to WASH disaster response towards
+early recovery phase. In early recovery stage, basic services are start working and
+humanitarian organizations adopt steps to resume daily activities for communities. The
+determination of exact timeline for initiation of recovery phase is difficult because response
+phase still remains active. In short, recovery phase prepare society for rehabilitation process.
+Furthermore, the guideline discusses safe and environment friendly way of decommissioning
+different WASH facilities; in case if they are no more required in the context of camps or
+unplanned settlements.
+
+ viii | P a g e
+1. Introduction
+
+This section briefly covers the major disaster events occurred in Pakistan in the past. The situation of
+Water, Sanitation and Hygiene (WASH) infrastructure in Pakistan context is also discussed. The
+overarching humanitarian principles and cross cutting themes which relates to the WASH
+interventions are discussed in detail. This section concludes with summarizing the overall objective,
+scope and purpose of the WASH guidelines document.
+
+1.1 Disasters in Pakistan
+
+Historically, Pakistan has considerably been affected by disasters. This included reoccurring of
+natural calamities such as earthquakes, floods, droughts, landslides, etc. According to National
+Disaster Management Plan (NDMP) 2019, Pakistan is among the top most countries that are most
+vulnerable to a large number of hazards. The National Disaster Management Authority (NDMA)
+estimate suggests that an average economic loss of US$ 3.99 has been incurred, annually, due to
+natural disasters between 1994 and 2013.
+
+More details for different disasters are provided below:
+
+1.1.1 Floods
+
+According to NDMP 2019, Pakistan is among top five South Asian Countries with the highest annual
+average number of people affected by floods. According to NDMA, the following are most
+vulnerable districts for floods in Pakistan.
+
+Figure 1: Most Vulnerable Districts - Floods and Flash Floods
+
+Monsoon-related floods have affected large portions of the population in recent years with major
+impacts on vulnerable groups such as female headed households. The Emergency Response
+Preparedness 2017-18 suggests that according to NDMA estimates that the floods 2010 to 2014
+resulted in a loss of over US$ 18 billion. These floods affected 38.12 million people and damaged
+3.45 million houses. In addition, the floods damaged destroyed crops cultivated over 10.63 million
+acres.
+
+ 1|Page
+Case Study - 2010 Pakistan Floods
+The 2010 floods were the most damaging floods country has witnessed in its history. These floods
+almost affected the entire country affecting nearly 20 million people. Furthermore, approximately,
+2,000 individuals lost their lives. As it was a major disaster, the international humanitarian
+community extended their support to the affected population.
+
+1.1.2 Earthquake
+
+The latest major earthquake that has affected Pakistan was in September 2019. This most recent
+earthquake has affected Mirpur area of Azad Jammu and Kashmir (AJK). Other major earthquake in
+Pakistan was the 2005 Pakistan earthquake. This affected Azad Kashmir and Khyber Pakhtunkhwa
+(KP) province. It has been registered as 7.6 on rector scale. There are other earthquakes happened in
+the past including a devastating earthquake in Awaran district of Baluchistan province. According to
+NDMA, the following are most vulnerable districts for earthquake in Pakistan.
+
+Figure 2: Most Vulnerable Districts - Earthquake
+
+Case Study - 2005 Pakistan Earthquake
+On October 8, 2005, the north-
+western regions of Pakistan was
+struck by a very strong earthquake,
+7.6 on Richter. The incident resulted
+in a loss of about 73,000 human lives,
+rendering a 3.3 million people as
+homeless. Neelum Valley, Mansehra
+division and Bagh district of AJK
+faced the major consequences. It also
+resulted in the destruction of
+multistoried building in Islamabad.
+
+ 2|Page
+1.1.3 Droughts
+
+The droughts have become an intermittent phenomenon in the desert areas of Pakistan. In the recent
+past, droughts have caused severe sufferings to the communities in Baluchistan, Sindh and Southern
+Punjab. According to Pakistan Meteorological Department (PMD), in these areas average annual
+rainfall is as low as 200-250 mm. As identified by NDMA, the following is the list of most
+vulnerable districts based on drought.
+
+Figure 3: Most Vulnerable Districts - Drought
+
+Case Study - 2000 Drought in Balochistan
+The drought affected around 1.2 million people in Balochistan, and resulted in the death loss of over
+a 100 people, due to dehydration. Millions of animals died as crops failed and people went on
+emergency food aid.
+
+1.1.4 Landslides
+
+Pakistan northern areas i.e. Gilgit Baltistan (GB), AJK and KP mostly consist of mountainous
+regions. Therefore, landslides disasters are likely to occur in the mountainous areas of these regions.
+The landslides or falling of big rock and debris are more common in the rainy seasons. The land
+slides or debris falling can potentially affect some individuals but are likely to also affect whole
+villages.
+
+1.1.5 Avalanches
+
+Areas of Pakistan in the north, such as Gilgit Baltistan, Kashmir, and northern parts of KP
+experience seasonal avalanches, every year. People inhibiting the surrounding areas are vulnerable to
+this catastrophe. Avalanches is considered as a type of local natural disaster and affect the areas, that
+directly fall in the limited radius, and experience it, often. The impact of the avalanche, therefore, is
+limited.
+
+ 3|Page
+According to NDMA, the following are most vulnerable districts for avalanches in Pakistan.
+
+Figure 4: Most Vulnerable Districts - Avalanche
+
+1.1.6 Cyclones
+
+Pakistan has diverse topography which also includes vast coastal belt at Sindh and Balochistan
+provinces. These coastal areas are prone to Cyclones. These cyclones have previously caused
+damages to coastal areas of Pakistan in particular to the Sindh province. As per NDMA, the
+following are the most vulnerable districts to cyclones.
+
+Figure 5: Most Vulnerable Districts - Cyclone
+
+ 4|Page
+Case Study – 2007 Cyclone Yemyin in the Coastal areas of Sindh and Balochistan
+Cyclone Yemyin was experiences in the coastal areas of Balochistan and and Sindh, and triggered
+flash floods. 730 died, 350,000 were displaced, and at least 1.5 million were affected; 2 million
+livestock perished.
+
+1.1.7 Tsunami
+
+Tsunamis are caused due to earthquakes or volcanic activity in the sea. Since independence of
+Pakistan in 1947, the country has not faced any major Tsunami which has resulted in large scale
+damages. However, the areas closer to the coastal belt are vulnerable to Tsunamis. According to
+NDMA, the following are most vulnerable districts for Tsunami in Pakistan.
+
+Figure 6: Most Vulnerable Districts - Tsunami
+
+Case Study – 1945 Balochistan Tsunami
+On 28 November, 1945, a very strong earthquake was experienced near the Makran coast, that
+resulted in a catastrophic 40-foot Tsunami in northern Arabian Sea. The event caused the death of
+around 4,000 people. The centre of earthquake was located 98km southwest of the Pasni, a small
+town.
+
+1.1.8 Extreme Temperature / Heat wave
+
+Pakistan‟s weather in summer can become very hot. Coupled with the climate change effect the
+summer temperature in many areas can reach around 50 C. Exposure to this level of high
+temperature can cause severe damage to the individuals especially to the elderly and young children.
+In one such event in 2015, an intense heat wave hit Pakistan, experiencing temperature as high as 51
+degree C, which was unprecedented.
+
+ 5|Page
+1.1.9 Human Induced Hazards in Pakistan
+
+These hazards include large fires in the cities and in rural areas. Pakistan has seen large damaging
+incidents of industrial fire and high rise building fire and collapse besides oil spills from the oil
+tankers. Extreme smog situation is also result of the extensive and uncontrolled emissions of the
+gasses in the air. These extreme smog events cause severe health risks.
+
+1.2 Water Sanitation and Hygiene
+
+Water, Sanitation and Hygiene sector covers aspects related to drinking water, sanitation, solid
+waste, drainage and hygiene promotion. WASH is one of the most needed interventions for the
+survival of people during emergencies. WASH includes access to safe drinking water, provision of
+basic sanitation, disposal of liquid and solid wastes, drainage and promotion of maintaining personal,
+domestic and environmental hygiene. In disaster situations, inadequate water supplies, poor
+sanitation, and lack of hygiene put lives at the risk of disease and death. Contaminated and
+inadequate supply of safe water can become a major health concern and source of disease. Similarly,
+human wastes mostly contain pathogens which are harmful and may become a potential source of
+disease, especially if left undisposed.
+
+Even in regular settings Pakistan WASH indicators are not encouraging as shown below:
+
+Figure 7: WASH Situation in Pakistan as per National Nutrition Survey 2018
+
+ 6|Page
+The following is the list of Sustainable Development Goals (SDGs) which emphasis on the WASH
+priorities:
+
+ Table 1: WASH SGD Goals
+ SDG Reference Description Relevant WASH Component
+ SDG 6.1 Achieve universal and equitable access Water
+ to safe and affordable drinking water
+ for all.
+ SDG 6.2 Achieve access to adequate and Sanitation and Hygiene
+ equitable sanitation and hygiene for all,
+ and end open defecation paying special
+ attention to the needs of women and
+ girls and those in vulnerable situations.
+
+The above suggests to meet SDGs targets, WASH sector has to carryout out concentrated efforts to
+ensure WASH coverage for everyone.
+
+1.3 Code of Conduct in Disaster Response Activities
+
+Any disaster response activities are implemented adhering to the code of conduct to ensure
+appropriate service delivery which is inclusive of ensuring beneficiaries dignity and making the
+service delivery accountable to the beneficiaries. The WASH guidelines developed are in line with
+the NDMA ACT 2010 and other guiding documents from NDMA such as NDMA guidelines for
+Child Protection in Emergencies, NDMA National Policy Guidelines – Vulnerable Groups in
+Disasters and NDMA Host Nation Support Guidelines etc. Similarly, the WASH guidelines are in
+line with the international standards and guidelines such as UNICEF Core Commitments for
+Children and SPHERE. They also adhere to the overall humanitarian principles as shown below:
+
+ Do no/less
+ harm
+
+ Humaintarian
+ Accoountability
+ Imperative
+
+ Humaintarian
+ Principles Participation of
+ Neutrality affected
+ populations
+
+ Respect for
+ Impartiality culture and
+ custom
+
+Figure 8: Humanitarian Principles
+
+ 7|Page
+Moreover, these WASH guidelines correspond to the Core Humanitarian Standards (CHS). The Core
+Humanitarian Standard on Quality and Accountability has devised nice commitments that can be
+sued by individuals and organization working in the humanitarian response domain with the intent to
+improve the quality delivery and effectiveness of the assistance. These commitments, also improves
+the accountability of the individuals as well as organizations involved in humanitarian support.
+Table 2: CHS Commitments
+Commitment Quality Criteria
+Commitment 1: Communities and people affected by crisis Humanitarian response is appropriate
+receive assistance appropriate and relevant to their needs. and relevant.
+Commitment 2: Communities and people affected by crisis Humanitarian response is effective
+have access to the humanitarian assistance they need at the and timely
+right time.
+Commitment 3: Communities and people affected by crisis Humanitarian response strengthens
+are not negatively affected and are more prepared, resilient local capacities and avoids negative
+and less at-risk as a result of humanitarian action. effects.
+
+Commitment 4: Communities and people affected by crisis Humanitarian response is based on
+know their rights and entitlements have access to information communication, participation and
+and participate in decisions that affect them. feedback.
+
+Commitment 5: Communities and people affected by crisis Complaints are welcomed and
+have access to safe and responsive mechanisms to handle addressed.
+complaints.
+Commitment 6: Communities and people affected by crisis Humanitarian response is
+receive coordinated, complementary assistance. coordinated and complementary.
+
+Commitment 7: Communities and people affected by crisis Humanitarian actors continuously
+can expect delivery of improved assistance as organizations learn and improve.
+learn from experience and reflection.
+Commitment 8: Communities and people affected by crisis Staff are supported to do their job
+receive the assistance they require from competent and well- effectively, and are treated fairly and
+managed staff and volunteers. equitably.
+Commitment 9: Communities and people affected by crisis Resources are managed and used
+can expect that the organizations assisting them are responsibly for their intended
+managing resources effectively, efficiently and ethically. purpose.
+
+1.4 Cross-cutting Themes
+
+WASH sector is not a stand-alone sector. It has direct and indirect linkages with other service
+delivery sectors when it comes to programming. There are certain cross cutting sectors, which are
+must to consider when it comes to field implementation. These cross cutting sectors such as Disaster
+Risk Reduction (DRR), Gender and Environment etc. The Gender doesn‟t not only refers to women
+as it doesn‟t not refer to differences based on sex. Rather Gender refers to the differences in roles and
+responsibilities of men and women, boys and girls etc. The gender considerations helps programmes
+to be adequately and appropriately designed e.g. in Pakistani culture (in most of the rural areas) it is
+mainly the responsibility of women and girls to fetch water from nearby sources. The vulnerabilities
+and vulnerable groups identified in this document are in line with the NDMA National Policy
+Guidelines – Vulnerable Groups in Disasters and NDMA ACT 2010. The NDMA ACT 2010
+
+ 8|Page
+emphasizes on the special provisions to be made for vulnerable groups. Similarly, the NDMA DRR
+Policy identifies women, children, persons with disabilities, older people, marginalized and remote
+communities as well as different religious groups as vulnerable segments of the societies whom
+needs should be given priority.
+
+1.4.1 Women
+
+Women in rural areas spend large shares of time daily fetching water for their households. This home
+chore negatively affects the girls‟ school attendance and success. Reducing distance to safe water
+supplies is a priority.
+
+Of all, women and girls are inexplicably affected by the lack of sanitation services. The lack of
+toilets at home make them vulnerable to, harassment and sexual assault, because of the non-
+availability of privacy. Sanitation needs among women is a priority.
+
+Girls frequently perform worse in schools, drop out or face challenges maintaining attendance due to
+lack of Menstrual Hygiene Management (MHM). This is prioritized by WASH in institutions.
+
+1.4.2 Children
+
+Children has the potential to be vital as change agents when it comes to improving community
+practices around sanitation and hygiene practices even for water conservation. Therefore, to engage
+the children (could be done through WASH in schools interventions) in the WASH program could be
+very effective. Similarly, biological age and stage of development determine children‟s capacity and
+needs. Special measures need to be taken in order to protect them from harms and have considerable
+access to basic services. The views of girls and boys of all ages and from all backgrounds needs to be
+sought, in order to give them with the opportunity to influence the services delivered to them.
+
+1.4.3 Older People / Elderly
+
+The WASH programs need to make sure that older people are considered, consulted with, and
+involved in, at all stages of service provision. Age-appropriate and accessible services are essential,
+for WASH programs to consider, along with environments and information, by using age-
+disaggregated data for programme monitoring and management. Similarly, the special needs in terms
+of provision of appropriate sanitation facility and provision of hand support next to the toilet seat to
+help the elderly people.
+
+1.4.4 People with Disabilities
+
+Persons with long-term physical, mental, intellectual impairments are considered as people with
+disabilities. Their interactions with various societal and other barriers, may limit their full and
+effective participation in society, in comparison to other people.
+
+WASH programs should make deliberate efforts to remove physical, communication and attitudinal
+barriers to their access and participation, by considering the capacities and needs of all persons with
+disabilities. Gender inequality and discrimination augments the risks to women and girls with
+disabilities. The people with disabilities require special needs in terms of provision of appropriate
+sanitation facility and provision of hand support next to the toilet seat to help them properly use the
+toilet. The access to the sanitation facility and water points can have a gentle ramp so that they can
+access these facilities with ease. Similarly, the door of the sanitation facility should be wide enough
+and the internal space of the sanitation facility should be enough for the people with disability to take
+their wheel chairs inside the toilets, if required.
+
+ 9|Page
+1.4.5 Other Extremely Vulnerable Groups
+
+Other extremely vulnerable groups such as widows, women headed households, transgender,
+minorities, people suffering from HIV etc specific needs to be considered when implementing
+WASH interventions in the field.
+
+1.4.6 Environmental Friendly Interventions
+
+There is a direct as well as indirect effect of humanitarian operations. The environmental risk needs
+to be assessed carefully in order to make the humanitarian response effective. Efforts should be made
+to minimize the environmental impact and the impact of transport, procurement, choice of materials,
+or land and natural resource use may be considered. For example, the latrines should be constructed
+from a safe distance from a ground water source.
+
+1.4.7 Disaster Resilient Interventions
+
+It is important to make all intervention disaster resilient to ensure sustainable use. For WASH it
+means constructing water, sanitation and other related infrastructure resilient to the identified
+hazards. The DRR measures can include initiatives such as constructing latrines and water points on
+raised platforms to keep them safe from easily getting flooded.
+
+1.5 Purpose and Scope of the Guidelines
+
+This guidelines document for WASH in disaster response in Pakistan will enable humanitarian actors
+and government line agencies to undertake a synergized and coherent response, recovery and
+rehabilitation, ensuring value for money and greater efficiency while working for an agreed
+minimum level of services appropriate to a context. The ultimate purpose of these guidelines and
+Standard Operating Procedures (SOPs) is to help NDMA carry out informed, responsible and
+integrated humanitarian actions that adhere to internationally recognized humanitarian standards for
+which Government of Pakistan is the signatory.
+
+ 10 | P a g e
+2. Institutional and Regulatory Framework for Disaster Management Authority
+
+This section of the report covers national disaster management institutional framework, and, overall
+water and sanitation institutional framework in the context of Pakistan. This section further
+elaborates the coordination arrangements between the government agencies/departments,
+international donors and national / international civil society partners.
+
+2.1 National Disaster Management Institutional Framework
+
+Since the devastating 2005 Pakistan Earthquake, disaster management has significantly advanced at
+the government level. Earthquake Reconstruction and Rehabilitation Authority (ERRA), National
+Disaster Management Authority and Provincial /State /Gilgit Baltistan Disaster Management
+Authorities (PDMAs) have been established since then. The following are the key legislations in
+Pakistan‟s history related to disaster management and response:
+
+ Table 3: Relevant Disaster Management Legislations in Pakistan
+ Year Legislation
+ 2015 Merger of ERC into NDMA
+ 2010 NDMA ACT
+ 2007 NDMA and NDMC
+ 2007 National Disaster Management Ordinance
+ 2005 Federal Relief Commission and ERRA
+ 1971 Emergency Relief Cell
+ 1958 Calamity ACT
+
+The NDMA is the lead agency for disaster management at the Federal level. NDMA is currently
+placed directly under the Prime Minister's Office. As per NDMA ACT 2010, overall, Pakistan has
+three tiered disaster management mechanism that is shown in the figure below:
+
+Figure 9: Key Disaster Management Structure in Pakistan
+
+The following are the key functions of NDMA:
+
+ 11 | P a g e
+ • Coordinating the disaster risk management at the national level
+ • Implementing disaster risk management strategies,
+ • Mapping the hazards,
+ • Developing guidelines,
+ • Ensuring the establishment of disaster management authorities at provincial, district and
+ municipal levels,
+ • Providing technical assistance to concerned departments,
+ • Organizing training to personnel,
+ • Serving as a lead agency for NGOs and international cooperation,
+ • Coordinating with the federal government
+ • Requiring any government department or agency to make available needed resources and
+ personnel.
+
+The following are the key functions of PDMAs:
+
+ • Lay down the Provincial disaster management policy.
+ • Lay down the Provincial Plan in accordance with the guidelines laid down by the National
+ Commission.
+ • Approve the disaster management plans prepared by the departments of the Provincial
+ Governments.
+ • Review the implementation of the plan.
+ • Oversee the provision of funds for mitigation and preparedness measures.
+ • Review the development plans of the different departments of the Province and ensure that
+ prevention and mitigation measures are integrated therein.
+ • Review the measures being taken for mitigation, capacity building and preparedness by the
+ departments of the Provincial Government and issue such guidelines or directions as may be
+ necessary.
+
+Similarly, the DDMAs are established at the district level for responding to disasters at local / field
+level. The DDMAs act as the district planning; coordinating and implementing body for disaster
+management and take all measures for the purposes of disaster management in the districts in
+accordance with the guidelines laid down by the NDMA and PDMA.
+
+2.2 Water Supply and Sanitation Institutional Framework in Pakistan
+
+The following is the detailed description of the water supply and sanitation institutional
+arrangements in Pakistan context.
+
+2.2.1 Federal / National Level Arrangements
+
+Currently, after the 18th Constitutional Amendment the Ministry of Climate Change is the
+responsible ministry for water and sanitation. The ministry provides overarching national level
+policies and strategies related to water and sanitation in the country. However, overall this is
+important to note that after the 18th Constitutional Amendment, the provinces have the primary
+responsibility and role for formulating strategies and policies according to their own needs and
+circumstances.
+
+On federal level, Pakistan Council of Research in Water Resources (PCRWR) works under Ministry
+of Science and Technology (MoST) and is mandated with carrying out research related to water
+conservation and water quality across the country.
+
+ 12 | P a g e
+2.2.2 Provincial / Regional Level Arrangements
+
+The 1973 Constitution assigned responsibility for the water supply and sanitation sector to provinces
+and service provision to local governments. Under the Local Government Ordinance (LGO) 2001,
+there are three tiers of local government in each province: Districts, Tehsils and Union Councils. In
+addition, large cities and towns in the country either have Water and Sanitation Agencies (WASAs)
+or others have developed Water and Sanitation Services Companies (WSSCs). These organizations
+are responsible for provision of water, sanitation and solid waste management services. In all other
+towns and in rural areas, water supply and sanitation operations are managed by Tehsil Municipal
+Administrations (TMAs) in small and medium-sized cities. In many instances the Operation and
+Management (O&M) of Water Supply Schemes (WSS) is handed over to the TMAs after
+construction by Public Health Engineering Departments (PHEDs). There are still capacity and
+operational challenges to the local government department in many instances.
+
+The following is the summary of water and sanitation services arrangements in different parts of the
+country.
+
+Table 4: WASH Institutions at the Provincial and Regional Levels
+Region / Urban Rural Large Cities
+Province
+ Development O&M Development O&M Development O&M
+AJK PHED PHED LG (policy, CBOs None N/A
+ planning,
+ allocation)
+
+Balochistan LG&RDD (policy, TMA PHED PHED/ LG&RDD WASAs
+ planning, allocation CBOs
+ etc.) PHED
+ undertakes
+ construction
+
+GB PHED wing in PHED LG/CBOs CBOs None N/A
+ Works and Services wing
+ Department
+Khyber LG&RDD (policy, TMA PHED PHED LG&RDD WSSCs in
+Pakhtunkha planning, allocation Peshawar,
+wa etc.) PHED Kohat,
+ undertakes Mardan and
+ construction Abbotttabad
+
+Punjab HUD & PHED TMA HUD & CBOs HUD & WASAs/WS
+ (policy, planning, PHED PHED SCs in
+ allocation) PHED (special Lahore,
+ undertakes PHED wing) Faisalabad,
+ construction Sahiwal etc
+Sindh LG&RDD (policy, TMA PHED and PHED / LG KWSB
+ planning, LG & RDD CBOs
+ allocation, etc.)
+ PHED undertakes
+ construction
+
+ 13 | P a g e
+2.2.3 Existing WASH Policies and Strategies
+
+The following is the key WASH policies and strategies at national and regional / provincial level:
+
+Table 5: Current WASH Policies and Strategies
+National / Policy / Strategy Year Lead Status
+Regional / / Department
+Provincial
+National Level National Drinking Water 2009 Ministry of Approved
+ Policy Climate Change
+ National Sanitation Policy 2006 Ministry of Approved
+ Climate Change
+ Pakistan Approach to Total 2011 Ministry of Approved
+ Sanitation Climate Change
+Region / Province Level
+AJK Drinking Water Policy 2011- 2010 LG Approved
+ 25
+Balochistan Balochistan Sanitation 2008 LG and PHED Approved
+ Strategy and Action Plan under a P&D
+ committee
+ Provincial Drinking Water 2010 LG and PHED Approved
+ Strategy and Action Plan under a P&D
+ committee
+GB Drinking Water Policy and 2010 LG Approved
+ Strategy 2011-25
+KP Khyber Pakhtunkhwa 2015 LG and PHED Approved
+ Drinking Water Policy under a P&D
+ committee
+ Khyber Pakhtunkhwa 2011 LG and PHED Draft
+ Sanitation Policy under a P&D
+ committee
+Punjab Punjab Municipal Water Act 2014 HUD & CDD Approved
+ Punjab Drinking Water Policy 2011 HUD & CDD Approved
+ Punjab Sanitation Policy 2015 HUD & CDD Draft
+Sindh Sindh Sanitation Strategy 2011 LG Approved
+
+2.3 Coordination between Pakistan Government and Development Partners
+
+At the time of disasters, individuals and organization of humanitarian assistance coordinates closely
+with the government structure at national and sub-national level to respond effectively to
+humanitarian needs in coordination and partnership. This coordination between the government and
+humanitarian partners is effectively done through humanitarian cluster approach.
+
+2.3.1 Humanitarian Cluster Approach
+
+The humanitarian sector is guided by a body called the Inter-Agency Standing Committee (IASC),
+established in 1992 by United Nations General Assembly resolution. IASC provides a platform to the
+humanitarian sector to develop policies and guidelines related to humanitarian response. Clusters are
+formed to be the humanitarian coordination mechanism of IASC. The Government of the hosting
+nation and National actors retain a primary role in initiation of the clusters. Cluster Lead Agencies
+are tasked with sector-wise leadership i.e. planning, ensuring sector goals are reached, providing
+
+ 14 | P a g e
+funding, technical capacity, stockpiles and resources, standardized guidance and tools, information
+management, etc.
+
+SPHERE Core Standard 2: Coordination
+Humanitarian response is planned and implemented in coordination with the relevant authorities,
+humanitarian agencies and civil society organizations engaged in impartial humanitarian action,
+working together for maximum efficiency, coverage and effectiveness
+
+The purpose of the cluster approach is to ensure coherent and effective WASH response through the
+mobilization of Government agencies, United Nations (UN) Agencies, International Organizations,
+Programmes and Funds, and Non-governmental organizations (NGOs) to respond in a strategic
+manner across all key clusters or areas of activity including WASH.
+
+2.3.2 The WASH Cluster
+
+The Global Lead for WASH cluster is UNICEF. In Pakistan WASH cluster is also lead by UNICEF
+e.g. UNICEF lead the cluster in Earthquake 2005, floods and Temporary Displaced Persons (TDP)
+response activities in Pakistan. The following are the six core functions WASH cluster is expected to
+carry out:
+
+Table 6: Core functions of WASH Cluster
+1 Support service delivery • Providing a platform that ensures service delivery is driven
+ by humanitarian response plan and strategic priorities.
+ • Developing mechanisms to eliminate duplication of service
+ delivery
+2 Inform the HC/HCT‟s • Preparing needs assessments and analysis of gaps (across
+ strategic decision-making and within clusters, using information management tools as
+ needed) to inform the setting of priorities.
+ • Identifying and finding solutions for (emerging)
+ gaps, obstacles, duplication and cross-cutting issues.
+ • Formulating priorities on the basis of analysis.
+3 Plan and implement • Developing sectoral plans, objectives and indicators that
+ cluster strategies directly support realization of overall response‟s strategic
+ objectives.
+ • Applying and adhering to common standards and guidelines.
+ • Clarifying funding requirements, helping to set priorities and
+ agreeing cluster contributions to the HC‟s overall
+ humanitarian funding proposals.
+4 Monitor and evaluate • Monitoring and reporting on activities and needs.
+ performance • Measuring progress against the cluster strategy and agreed
+ results.
+ • Recommending corrective action where necessary.
+5 Build national capacity in preparedness and contingency planning
+6 Support robust advocacy
+
+2.3.3 WASH Cluster – Coordination Framework
+
+For different situations, different coordination frameworks can be utilized. Based upon the situation;
+the frameworks are categorized as follows:
+
+ 15 | P a g e
+National level Coordination - National-level coordination focuses on strategic aspects of WASH
+Cluster programming and contributing to the coherence of the overall disaster response. At this stage
+national level coordination meetings are conducted to provide policy and overall direction to the
+disaster response. The coordination at national level involves the following:
+
+ • Support for joint assessments
+
+ • Negotiation and agreement with government and other Clusters on policy guidelines, overall
+ priorities, and resource allocations
+
+ • Interpreting and establishing technical guidelines relative to international and national
+ standards
+
+Case Study – WASH Cluster Technical Working Group in Pakistan
+The KP WASH Cluster established technical working groups led by humanitarian organizations on
+water supply, sanitation, hygiene promotion and inclusiveness to develop sectoral guidelines on the
+standardization of response.
+
+Sub-national level coordination - It focuses on the detail of both planning and implementation of
+WASH related activities: who is doing, what is being done, and where is it being done. An effective
+Cluster coordination structure at sub-national level will help facilitate effective information
+exchange, monitoring of the disaster situation, progress of the WASH response, and adherence to
+agreed standards. At this level provincial and district level coordination meetings are carried out.
+
+The following is a sample WASH cluster stakeholder analysis tool which can be used for identifying
+WASH stakeholders:
+
+Table 7: WASH Cluster Stakeholder Analysis Tool
+Stakeholder Level of Current Expected Stakeholder How How to
+Name, Importance Support input from interest stakeholder strategically
+Category (Low, (Low, Stakeholder can support engage the
+and Role Medium, Medium, in disaster stakeholder
+ High) High) WASH
+ programming
+
+The following are the key stakeholders identified considering WASH sector:
+
+Table 8: Stakeholders Analysis
+Role Stakeholder
+Planning and National Disaster Management Authority (NDMA) – For national level disaster
+Preparedness preparedness and response
+ Ministry of Climate Change – For policies on ensuring resilience and predicting
+ climate impacts on WASH
+ Environmental Protection Agency
+ Public Health Engineering Department – for providing water and sanitation to the
+ public, including in emergencies
+ Ministry of Health – for health related policy matters
+ Planning and Development (P&D) Department – including P&D about Water and
+ Sanitation)
+
+ 16 | P a g e
+ Department of Education – for School WASH programs
+ Provincial Disaster Management Authority (PDMA) – for local level
+ administration of disaster preparedness and response
+ Environmental Protection Agencies – data and enforcement of environmental
+ standards preventing disasters
+ Municipal Administration (TMA etc.) – implementing preparedness plans
+ Pakistan Council of Research in Water Resources (PCRWR) – providing guidance
+ on water quality issues
+ UNDP – Disaster Risk Reduction, preparedness and recovery efforts policy
+ formulation
+ UNICEF – Lead Emergency Agency under IASC emergency preparedness plans
+ organization, capacity building and more
+ DFID, SIDA and Other donors – Funding and expertise for DRR and preparedness
+ Media – Communication strategy, infrastructure, trained staff and resources for
+ awareness raising
+ Civil Society Organizations – Communication strategy, infrastructure, trained staff
+ and resources for awareness raising
+ Education Sector and Academia – Awareness among citizens and youth and
+ research – awareness raising among citizens and youth and research
+ Affected Population
+Response Elected Representatives - Declaring emergency, overseeing situation, finding and
+ allocating resources towards disaster response and relief, including allocating
+ military assets as necessary e.g. Helicopters
+ National Disaster Management Authority (NDMA) – for national level disaster
+ preparedness and response
+ Public Health Engineering Department – for providing water and sanitation to the
+ public including in emergencies
+ Provincial Disaster Management Authority (PDMA) – for local level
+ administration of disaster preparedness and response
+ Municipal Administration (TMA, etc.) – implementing plans
+ Civil Works Department – implementing plans
+ Media – information dissemination, fund raising, awareness, etc
+ Civil Society Organizations – implementation partners which do local level field
+ work
+ Private Companies – donations, public service and responsibility drives, etc.
+ Community Based Organizations (CBOs) – helping reach and organize
+ beneficiaries on the location of disaster, acting as intermediaries between
+ beneficiaries and aid
+ Affected Population
+Coordination National Disaster Management Authority (NDMA) – for national level disaster
+Role preparedness and response
+ Provincial Disaster Management Authority (PDMA) – for local level
+ administration of disaster preparedness and response
+ WASH Cluster – groups of humanitarian organizations coordinating response to a
+ need situation
+ UNOCHA – interagency coordination and information management
+ Disaster Emergency Committee – Disaster Emergency Fund Raising
+ Line departments such as Public Health Engineering and Local Government
+ Others such as WatSan Cell in KP
+
+ 17 | P a g e
+District level WASH stakeholders analysis:
+
+Table 9: WASH District Level Stakeholder Analysis
+Roles and Responsibilities / Concerned Stakeholder Stakeholder Contact Details
+Strengths
+Government Line Departments
+Drinking Water Provision  District Government Contact details including
+  TMA contact number, email address
+  PHED and street address
+  Other……………
+Sanitation  District Government Contact details including
+  TMA contact number, email address
+  PHED and street address
+  Other……………
+Hygiene Promotion  District Health Contact details including
+ Department contact number, email address
+ and street address
+Non-Governmental Organizations (NGOs)
+Drinking Water Provision  Organization ABC Contact details including
+  Organization ABC contact number, email address
+  Organization ABC and street address
+Sanitation  Organization ABC Contact details including
+  Organization ABC contact number, email address
+  Organization ABC and street address
+Hygiene Promotion  Organization ABC Contact details including
+  Organization ABC contact number, email address
+  Organization ABC and street address
+
+ 18 | P a g e
+3. Preparedness for WASH
+
+This part of the report will cover topics related to overall disaster preparedness, and more specifically
+cover the areas of WASH sector preparedness status and needs. This section covers the preparedness
+aspects such as contingency planning, coordination structure, stock pre-positioning, assessments,
+information management and capacity building in detail.
+
+3.1 Introduction
+
+In order to cope with any form of disastrous events, preparedness measures are formulated: to
+prevent, mitigate and tackle any harmful scenarios. The nature, magnitude and forms of disaster vary
+accordingly. Pakistan is vulnerable to many disaster events. In case of such events, preparedness
+measures help in formulating plans: to identify potential hazard events, to prepare for immediate
+effects and to initiate recovery cycle in disaster effected areas as soon as possible. In broader sense,
+these measures will provide a form of „funnel‟ approach to any organization working in disaster-hit
+areas.
+
+The aim of disaster WASH preparedness is to build resilience, reach a rational level of preparation,
+and strengthen the handling capacity of local WASH actors. In case of Pakistan, the national WASH
+Coordination Structures operating under UNOCHA and NDMA ensure preparedness to respond to
+any disaster within the country.
+
+3.2 WASH Sector Preparedness
+
+Generally, the external support related to any humanitarian crisis takes several days or weeks to
+arrive. Therefore, it is important that on the basis on available in-country capacity, there is a plan in
+place, to deal with the initial phase of a disaster. This plan is referred as Emergency Preparedness
+and Response Plan (EPRP). The primary aim of the EPRP approach is to optimize the speed and
+volume of critical assistance delivered immediately after the onset of a humanitarian crisis. The
+following are the WASH EPRP key components as detailed below:
+
+  Contingency Planning;
+  Coordination Structure;
+  Stock Piles / Stock pre-positioning;
+  Assessment Tools;
+  WASH Information Management; and
+  Capacity Building.
+
+ 19 | P a g e
+3.2.1 Contingency Planning
+
+Overall, WASH contingency planning is a preparedness action undertaken by the WASH
+stakeholders for a more swift and effective response. Contingency planning is a management tool
+used to analyze the impact of potential crises. It is a pre-emptive approach adopted to ensure that
+sufficient and suitable arrangements are made prior to any event in a timely, effective, and suitable
+way to the needs of the affected population. The component of contingency plan discussed here is
+more in the context for preparing for the disaster response and not focused on taking structural
+mitigation measures for the potential hazards. The overall contingency plan should be able to list
+down the stakeholders / partners capacity in terms of available human resources, geographic
+presence and available financial and material support.
+
+ Table 10: Contingency Planning as Preparedness of Stakeholders
+ Year: Disaster Type:
+ Name of Stakeholder:
+ Type (Govt./INGO/NGO/Other): Role in WASH: National / Local Level:
+ Working Areas Activity Possible Resources
+ Type Numbrs
+ District Tehsil Union Water Manpower
+ Councils Supply
+ Logistics
+ Budgets
+ Sanitation Manpower
+ Logistics
+ Budgets
+ Hygiene Manpower
+ Logistics
+ Budgets
+
+For better planning, the contingency plan should also consider likely disaster situations and the
+number of individuals possibly will in need of WASH assistance. Furthermore, the plan should also
+elaborate further on the type of WASH assistance that will be required. It is important to note that
+NDMA has already done overall scenario planning related the more likely disasters and its possible
+effect.
+
+3.2.2 Coordination Structure
+
+The WASH coordination structure is covered in the earlier section of this document. As discussed
+earlier the lead role is with NDMA whilst the WASH cluster provides day to day coordination
+platform to the humanitarian sector. A few key elements are summarized below for quick reference:
+
+ 20 | P a g e
+Figure 10: WASH Cluster Stakeholders Role related to Coordination
+
+3.2.3 Stock pre-positioning
+
+The WASH related stock piles should be arranged in line with the number of beneficiaries outlined
+in the contingency plan. The following are some of the key consideration for the WASH contingency
+stock piling.
+
+Table 11: WASH Stockpile Items
+Stock Piling Items
+Supplies to help ensure adequate quantity and clean storage of safe drinking water:
+ - Water purification tablets (i.e. Chlorine tablet, etc.)
+ - Drinking water collection containers
+ - Emergency water distribution tanks
+ - Emergency water distribution pipes and fittings
+ - Water supply tool kits
+ - Generator-assisted water pumps (tube well dewatering or water supply)
+ - Jerry cans for water storage
+ - Solar-supplied water pumps
+ - Centralized drinking water treatment systems (i.e. Filtration plant, Reverse Osmosis, Nano-
+ filter, etc.)
+ - Decentralized drinking water treatment systems (i.e. Household filter, etc.)
+ - Household drinking water collection system and hygiene management
+
+ 21 | P a g e
+Sanitation assets to ensure safe disposal of excreta and dignified facilities:
+ - Tool kits for the construction of emergency latrines (i.e. shawl, CGI sheet, pipes)
+ - Pit Latrine accessories (i.e. slab, shelter cover, etc.)
+ - Bucket or container
+ - Lotta or Mug
+ - Toilet paper
+ - Waste Bin
+ - Emergency container latrine
+Assets to ensure supply of essential hygiene materials in emergencies (a complete hygiene kit
+component are included in the annexure):
+ - Hand washing lotion or soap
+ - Shampoo
+ - Toothpaste and Toothbrush
+ - Towel
+ - Sanitary napkins
+ - Safety pins and comb
+ - Nail cutter etc. (brooms, pails, etc.)
+
+A WASH stockpile checklist in this regards can be helpful to estimate the available WASH stocks
+and any gaps to fill. A sample checklist is provided below which can be used by the NDMA and/or
+WASH cluster to list down the available WASH stocks with the government institutions and other
+stakeholders.
+
+Table 12: Stockpile Checklist
+W
