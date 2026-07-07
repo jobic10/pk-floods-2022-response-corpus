@@ -1,0 +1,157 @@
+Acknowledgement
+
+ We would like to acknowledge the contribution and participation of
+ communities, NGOs, UN and government representatives made towards
+ development of this document.
+Contents
+Acknowledgement .................................................................................................................
+List of Acronyms ................................................................................................................ iii
+List of Tables ....................................................................................................................... v
+List of Figures..................................................................................................................... vi
+List of Photos ...................................................................................................................... vi
+1. Introduction ................................................................................................................. 1
+1.1 Disasters in Pakistan ................................................................................................ 1
+1.1.1 Floods .................................................................................................................... 1
+1.1.2 Earthquake ............................................................................................................ 2
+1.1.3 Droughts ................................................................................................................ 3
+1.1.4 Landslides .............................................................................................................. 3
+1.1.5 Avalanches ............................................................................................................. 3
+1.1.6 Cyclones ................................................................................................................. 4
+1.1.7 Tsunami ................................................................................................................. 5
+1.1.8 Extreme Temperature / Heat wave ...................................................................... 5
+1.1.9 Human Induced Hazards in Pakistan .................................................................. 6
+1.2 Water Sanitation and Hygiene ................................................................................. 6
+1.3 Code of Conduct in Disaster Response Activities .................................................... 7
+1.4 Cross-cutting Themes ............................................................................................... 8
+1.4.1 Women................................................................................................................... 9
+1.4.2 Children ................................................................................................................. 9
+1.4.3 Older People / Elderly ........................................................................................... 9
+1.4.4 People with Disabilities ......................................................................................... 9
+1.4.5 Other Extremely Vulnerable Groups ................................................................. 10
+1.4.6 Environmental Friendly Interventions............................................................... 10
+1.4.7 Disaster Resilient Interventions .......................................................................... 10
+1.5 Purpose and Scope of the Guidelines ..................................................................... 10
+2. Institutional and Regulatory Framework for Disaster Management Authority ..... 11
+2.1 National Disaster Management Institutional Framework .................................... 11
+2.2 Water Supply and Sanitation Institutional Framework in Pakistan .................... 12
+2.2.1 Federal / National Level Arrangements ............................................................. 12
+2.2.2 Provincial / Regional Level Arrangements ........................................................ 13
+2.2.3 Existing WASH Policies and Strategies.............................................................. 14
+2.3 Coordination between Pakistan Government and Development Partners........... 14
+2.3.1 Humanitarian Cluster Approach ....................................................................... 14
+2.3.2 The WASH Cluster ............................................................................................. 15
+
+ i|Page
+2.3.3 WASH Cluster – Coordination Framework ...................................................... 15
+3. Preparedness for WASH ............................................................................................ 19
+3.1 Introduction ............................................................................................................ 19
+3.2 WASH Sector Preparedness .................................................................................. 19
+3.2.1 Contingency Planning ......................................................................................... 20
+3.2.2 Coordination Structure ....................................................................................... 20
+3.2.3 Stock pre-positioning .......................................................................................... 21
+3.2.4 Assessment Tools ................................................................................................. 22
+3.2.5 WASH Information Management ...................................................................... 23
+3.2.6 Capacity Building................................................................................................ 25
+4. WASH Interventions ..................................................................................................... 26
+4.1 Introduction ............................................................................................................ 26
+4.2 WASH Assessment for Disaster Response ............................................................. 26
+4.3 Coordination - Roles and Responsibilities of Stakeholders ....................................... 27
+4.4 Provision of WASH Services .................................................................................. 27
+4.4.1 Provision of WASH Services – Water Interventions ......................................... 27
+4.4.2 Provision of WASH Services – Sanitation Interventions ................................... 27
+4.4.3 Provision of WASH Services – Hygiene Interventions ...................................... 28
+4.5 Provision of WASH Services – Special Considerations......................................... 28
+4.5.1 Provision of WASH Services – Urban Settings .................................................. 28
+4.5.2 Provision of WASH Services – Camp Settings................................................... 30
+5. Early Recovery .............................................................................................................. 32
+5.1 Introduction ................................................................................................................. 32
+5.2 Transition to Early Recovery Phase ........................................................................... 32
+5.3 Decommissioning of WASH Infrastructure ............................................................... 32
+4. Annexes ...................................................................................................................... 33
+
+ ii | P a g e
+List of Acronyms
+
+AJK Azad Jammu and Kashmir
+AWG Assessment Working Group
+CBOs Community Based Organizations
+CHS Core Humanitarian Standards
+DC Deputy Commissioner
+DFID Department for International Development
+DM Disaster Management
+DPO District Police Officer
+DRR Disaster Risk Reduction
+EDO Executive District Officer
+EPRP Emergency Preparedness and Response Plan
+ERRA Earthquake Reconstruction and Rehabilitation Authority
+EU European Union
+FATA Federally Administered Tribal Areas
+GB Gilgit Baltistan
+GCER Global Cluster for Early Recovery
+HCT Humanitarian Country Team
+IASC Inter-Agency Standing Committee
+IEC Information, Education and Communication
+IM Information Management
+KP Khyber Pakhtunkhwa
+LG&RDD Local Government and Rural Development Department
+LGO Local Government Ordinance
+MHM Menstrual Hygiene Management
+MIRA Multi-Sector Initial Rapid Assessment
+MoST Ministry of Science and Technology
+NDMA National Disaster Management Authority
+NDMP National Disaster Management Plan
+NGOs Non-governmental Organizations
+O&M Operation and Maintenance
+P&D Planning and Development
+PCRWR Pakistan Council of Research in Water Resources
+PDMA Provincial /State /Gilgit Baltistan Disaster Management Authorities
+PDNA Post-Disaster Needs Assessment
+PHED Public Health Engineering Department
+PMD Pakistan Meteorological Department
+SDG Sustainable Development Goal
+SOPs Standard Operating Procedures
+SUPARCO Space and Upper Atmosphere Research Commission
+TDP Temporary Displaced Person
+TMAs Municipal Administrations
+UN United Nations
+US$ United States Dollar
+WAPDA Water and Power Development Authority
+WASAs Water and Sanitation Agencies
+WASH Water, Sanitation and Hygiene
+
+ iii | P a g e
+WB World Bank
+WSS Water and Sanitation Service
+WSSCs Water and Sanitation Services Companies
+
+ iv | P a g e
+List of Tables
+
+Table 1: WASH SGD Goals .................................................................................................. 7
+Table 2: CHS Commitments.................................................................................................. 8
+Table 3: Relevant Disaster Management Legislations in Pakistan ........................................ 11
+Table 4: WASH Institutions at the Provincial and Regional Levels ..................................... 13
+Table 5: Current WASH Policies and Strategies .................................................................. 14
+Table 6: Core functions of WASH Cluster........................................................................... 15
+Table 7: WASH Cluster Stakeholder Analysis Tool ............................................................ 16
+Table 8: Stakeholders Analysis............................................................................................ 16
+Table 9: WASH District Level Stakeholder Analysis........................................................... 18
+Table 10: Contingency Planning as Preparedness of Stakeholders ....................................... 20
+Table 11: WASH Stockpile Items........................................................................................ 21
+Table 12: Stockpile Checklist .............................................................................................. 22
+Table 13: WASH Information Management in Disaster Response ....................................... 24
+Table 14: WASH Data Disaggregation ................................................................................ 27
+Table 15: Key Considerations for WASH Interventions in Urban Settings........................... 30
+
+ v|Page
+List of Figures
+
+Figure 1: Most Vulnerable Districts - Floods and Flash Floods ........................................ 1
+Figure 2: Most Vulnerable Districts - Earthquake ............................................................ 2
+Figure 3: Most Vulnerable Districts - Drought .................................................................. 3
+Figure 4: Most Vulnerable Districts - Avalanche .............................................................. 4
+Figure 5: Most Vulnerable Districts - Cyclone .................................................................. 4
+Figure 6: Most Vulnerable Districts - Tsunami ................................................................. 5
+Figure 7: WASH Situation in Pakistan as per National Nutrition Survey 2018 ............... 6
+Figure 8: Humanitarian Principles..................................................................................... 7
+Figure 9: Key Disaster Management Structure in Pak

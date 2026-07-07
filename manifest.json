@@ -1,0 +1,655 @@
+{
+ "crisis": "Pakistan monsoon floods 2022 humanitarian response",
+ "note": "Frozen field-report corpus. Read each text_url; cluster, region, figures and needs are inside the text, not the manifest.",
+ "count": 108,
+ "reports": [
+  {
+   "report_id": "SR-001",
+   "source": "OCHA",
+   "date": "2022-08-26",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-001.txt"
+  },
+  {
+   "report_id": "SR-002",
+   "source": "OCHA",
+   "date": "2022-09-02",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-002.txt"
+  },
+  {
+   "report_id": "SR-003",
+   "source": "Doctors Worldwide",
+   "date": "2022-09-03",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-003.txt"
+  },
+  {
+   "report_id": "SR-004",
+   "source": "OCHA",
+   "date": "2022-09-09",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-004.txt"
+  },
+  {
+   "report_id": "SR-005",
+   "source": "OCHA",
+   "date": "2022-09-12",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-005.txt"
+  },
+  {
+   "report_id": "SR-006",
+   "source": "OCHA",
+   "date": "2022-09-13",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-006.txt"
+  },
+  {
+   "report_id": "SR-007",
+   "source": "UNHCR",
+   "date": "2022-09-19",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-007.txt"
+  },
+  {
+   "report_id": "SR-008",
+   "source": "OCHA",
+   "date": "2022-09-20",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-008.txt"
+  },
+  {
+   "report_id": "SR-009",
+   "source": "OCHA",
+   "date": "2022-09-27",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-009.txt"
+  },
+  {
+   "report_id": "SR-010",
+   "source": "IOM",
+   "date": "2022-09-29",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-010.txt"
+  },
+  {
+   "report_id": "SR-011",
+   "source": "OCHA",
+   "date": "2022-10-01",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-011.txt"
+  },
+  {
+   "report_id": "SR-012",
+   "source": "IOM",
+   "date": "2022-10-04",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-012.txt"
+  },
+  {
+   "report_id": "SR-013",
+   "source": "OCHA",
+   "date": "2022-10-12",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-013.txt"
+  },
+  {
+   "report_id": "SR-014",
+   "source": "IOM",
+   "date": "2022-11-25",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-014.txt"
+  },
+  {
+   "report_id": "SR-015",
+   "source": "OCHA",
+   "date": "2022-12-09",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-015.txt"
+  },
+  {
+   "report_id": "SR-016",
+   "source": "OCHA",
+   "date": "2023-01-06",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-016.txt"
+  },
+  {
+   "report_id": "SR-017",
+   "source": "Education Cluster",
+   "date": "2022-08-30",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-017.txt"
+  },
+  {
+   "report_id": "SR-018",
+   "source": "RI",
+   "date": "2022-09-08",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-018.txt"
+  },
+  {
+   "report_id": "SR-019",
+   "source": "Education Cluster",
+   "date": "2022-09-11",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-019.txt"
+  },
+  {
+   "report_id": "SR-020",
+   "source": "ECW",
+   "date": "2022-09-23",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-020.txt"
+  },
+  {
+   "report_id": "SR-021",
+   "source": "UNICEF",
+   "date": "2023-01-13",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-021.txt"
+  },
+  {
+   "report_id": "SR-022",
+   "source": "Education Cluster",
+   "date": "2023-04-21",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-022.txt"
+  },
+  {
+   "report_id": "SR-023",
+   "source": "MDM",
+   "date": "2022-09-08",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-023.txt"
+  },
+  {
+   "report_id": "SR-024",
+   "source": "WFP",
+   "date": "2022-10-06",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-024.txt"
+  },
+  {
+   "report_id": "SR-025",
+   "source": "WFP",
+   "date": "2022-10-11",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-025.txt"
+  },
+  {
+   "report_id": "SR-026",
+   "source": "WFP",
+   "date": "2022-10-14",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-026.txt"
+  },
+  {
+   "report_id": "SR-027",
+   "source": "WFP",
+   "date": "2022-10-20",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-027.txt"
+  },
+  {
+   "report_id": "SR-028",
+   "source": "World Bank",
+   "date": "2022-12-20",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-028.txt"
+  },
+  {
+   "report_id": "SR-029",
+   "source": "IFRC",
+   "date": "2022-12-21",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-029.txt"
+  },
+  {
+   "report_id": "SR-030",
+   "source": "WFP",
+   "date": "2022-12-23",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-030.txt"
+  },
+  {
+   "report_id": "SR-031",
+   "source": "WFP",
+   "date": "2022-12-31",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-031.txt"
+  },
+  {
+   "report_id": "SR-032",
+   "source": "WFP",
+   "date": "2023-01-26",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-032.txt"
+  },
+  {
+   "report_id": "SR-033",
+   "source": "WFP",
+   "date": "2023-02-13",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-033.txt"
+  },
+  {
+   "report_id": "SR-034",
+   "source": "WFP",
+   "date": "2023-02-28",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-034.txt"
+  },
+  {
+   "report_id": "SR-035",
+   "source": "WFP",
+   "date": "2023-02-28",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-035.txt"
+  },
+  {
+   "report_id": "SR-036",
+   "source": "WFP",
+   "date": "2023-03-31",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-036.txt"
+  },
+  {
+   "report_id": "SR-037",
+   "source": "IFRC",
+   "date": "2023-04-10",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-037.txt"
+  },
+  {
+   "report_id": "SR-038",
+   "source": "UNSDG",
+   "date": "2023-05-11",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-038.txt"
+  },
+  {
+   "report_id": "SR-039",
+   "source": "WHO",
+   "date": "2022-08-30",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-039.txt"
+  },
+  {
+   "report_id": "SR-040",
+   "source": "ACTED",
+   "date": "2022-09-03",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-040.txt"
+  },
+  {
+   "report_id": "SR-041",
+   "source": "UN SG",
+   "date": "2022-10-07",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-041.txt"
+  },
+  {
+   "report_id": "SR-042",
+   "source": "UNHCR",
+   "date": "2022-10-07",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-042.txt"
+  },
+  {
+   "report_id": "SR-043",
+   "source": "WHO",
+   "date": "2022-10-13",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-043.txt"
+  },
+  {
+   "report_id": "SR-044",
+   "source": "Govt. UK",
+   "date": "2022-10-13",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-044.txt"
+  },
+  {
+   "report_id": "SR-045",
+   "source": "WHO",
+   "date": "2022-10-17",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-045.txt"
+  },
+  {
+   "report_id": "SR-046",
+   "source": "Salesians",
+   "date": "2022-10-18",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-046.txt"
+  },
+  {
+   "report_id": "SR-047",
+   "source": "Direct Relief",
+   "date": "2022-10-20",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-047.txt"
+  },
+  {
+   "report_id": "SR-048",
+   "source": "UNICEF",
+   "date": "2022-10-28",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-048.txt"
+  },
+  {
+   "report_id": "SR-049",
+   "source": "UN News",
+   "date": "2022-11-01",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-049.txt"
+  },
+  {
+   "report_id": "SR-050",
+   "source": "WHO",
+   "date": "2022-11-23",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-050.txt"
+  },
+  {
+   "report_id": "SR-051",
+   "source": "Action Against Hunger",
+   "date": "2022-12-07",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-051.txt"
+  },
+  {
+   "report_id": "SR-052",
+   "source": "Islamic Relief",
+   "date": "2023-01-03",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-052.txt"
+  },
+  {
+   "report_id": "SR-053",
+   "source": "IMC",
+   "date": "2023-02-13",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-053.txt"
+  },
+  {
+   "report_id": "SR-054",
+   "source": "WHO",
+   "date": "2023-04-18",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-054.txt"
+  },
+  {
+   "report_id": "SR-055",
+   "source": "CSIS",
+   "date": "2022-09-14",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-055.txt"
+  },
+  {
+   "report_id": "SR-056",
+   "source": "UNHCR",
+   "date": "2022-09-20",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-056.txt"
+  },
+  {
+   "report_id": "SR-057",
+   "source": "ECHO",
+   "date": "2022-10-06",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-057.txt"
+  },
+  {
+   "report_id": "SR-058",
+   "source": "OCHA",
+   "date": "2022-10-19",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-058.txt"
+  },
+  {
+   "report_id": "SR-059",
+   "source": "UNICEF",
+   "date": "2022-10-21",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-059.txt"
+  },
+  {
+   "report_id": "SR-060",
+   "source": "OCHA",
+   "date": "2022-10-29",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-060.txt"
+  },
+  {
+   "report_id": "SR-061",
+   "source": "MSF",
+   "date": "2023-01-09",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-061.txt"
+  },
+  {
+   "report_id": "SR-062",
+   "source": "UNICEF",
+   "date": "2023-01-09",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-062.txt"
+  },
+  {
+   "report_id": "SR-063",
+   "source": "UNICEF",
+   "date": "2023-01-18",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-063.txt"
+  },
+  {
+   "report_id": "SR-064",
+   "source": "IRC",
+   "date": "2023-01-22",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-064.txt"
+  },
+  {
+   "report_id": "SR-065",
+   "source": "Save the Children",
+   "date": "2023-03-09",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-065.txt"
+  },
+  {
+   "report_id": "SR-066",
+   "source": "OCHA",
+   "date": "2023-03-09",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-066.txt"
+  },
+  {
+   "report_id": "SR-067",
+   "source": "WFP",
+   "date": "2023-04-06",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-067.txt"
+  },
+  {
+   "report_id": "SR-068",
+   "source": "IRC",
+   "date": "2023-04-17",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-068.txt"
+  },
+  {
+   "report_id": "SR-069",
+   "source": "WFP",
+   "date": "2023-05-10",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-069.txt"
+  },
+  {
+   "report_id": "SR-070",
+   "source": "OCHA",
+   "date": "2023-05-12",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-070.txt"
+  },
+  {
+   "report_id": "SR-071",
+   "source": "OCHA",
+   "date": "2023-06-13",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-071.txt"
+  },
+  {
+   "report_id": "SR-072",
+   "source": "WFP",
+   "date": "2023-06-15",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-072.txt"
+  },
+  {
+   "report_id": "SR-073",
+   "source": "UNICEF",
+   "date": "2022-09-01",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-073.txt"
+  },
+  {
+   "report_id": "SR-074",
+   "source": "IRC",
+   "date": "2022-09-13",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-074.txt"
+  },
+  {
+   "report_id": "SR-075",
+   "source": "DFS",
+   "date": "2022-09-16",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-075.txt"
+  },
+  {
+   "report_id": "SR-076",
+   "source": "UNFPA",
+   "date": "2022-09-21",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-076.txt"
+  },
+  {
+   "report_id": "SR-077",
+   "source": "IOM",
+   "date": "2022-11-01",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-077.txt"
+  },
+  {
+   "report_id": "SR-078",
+   "source": "UNHCR",
+   "date": "2022-11-26",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-078.txt"
+  },
+  {
+   "report_id": "SR-079",
+   "source": "UNHCR",
+   "date": "2023-03-14",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-079.txt"
+  },
+  {
+   "report_id": "SR-080",
+   "source": "IOM",
+   "date": "2023-04-04",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-080.txt"
+  },
+  {
+   "report_id": "SR-081",
+   "source": "UNHCR",
+   "date": "2023-04-30",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-081.txt"
+  },
+  {
+   "report_id": "SR-082",
+   "source": "UNHCR",
+   "date": "2023-06-02",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-082.txt"
+  },
+  {
+   "report_id": "SR-083",
+   "source": "Turkish Red Crescent",
+   "date": "2022-08-27",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-083.txt"
+  },
+  {
+   "report_id": "SR-084",
+   "source": "IOM",
+   "date": "2022-08-29",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-084.txt"
+  },
+  {
+   "report_id": "SR-085",
+   "source": "UNHCR",
+   "date": "2022-09-19",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-085.txt"
+  },
+  {
+   "report_id": "SR-086",
+   "source": "Govt. Pakistan",
+   "date": "2022-09-28",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-086.txt"
+  },
+  {
+   "report_id": "SR-087",
+   "source": "IOM",
+   "date": "2022-09-30",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-087.txt"
+  },
+  {
+   "report_id": "SR-088",
+   "source": "UNICEF",
+   "date": "2022-10-08",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-088.txt"
+  },
+  {
+   "report_id": "SR-089",
+   "source": "UNHCR",
+   "date": "2022-10-10",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-089.txt"
+  },
+  {
+   "report_id": "SR-090",
+   "source": "HelpAge",
+   "date": "2022-10-24",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-090.txt"
+  },
+  {
+   "report_id": "SR-091",
+   "source": "IMC",
+   "date": "2022-11-08",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-091.txt"
+  },
+  {
+   "report_id": "SR-092",
+   "source": "OCHA",
+   "date": "2022-11-13",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-092.txt"
+  },
+  {
+   "report_id": "SR-093",
+   "source": "IRC",
+   "date": "2022-11-22",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-093.txt"
+  },
+  {
+   "report_id": "SR-094",
+   "source": "IOM",
+   "date": "2022-11-28",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-094.txt"
+  },
+  {
+   "report_id": "SR-095",
+   "source": "IOM",
+   "date": "2022-11-28",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-095.txt"
+  },
+  {
+   "report_id": "SR-096",
+   "source": "Save the Children",
+   "date": "2023-04-22",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-096.txt"
+  },
+  {
+   "report_id": "SR-097",
+   "source": "ACAPS",
+   "date": "2023-05-17",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-097.txt"
+  },
+  {
+   "report_id": "SR-098",
+   "source": "Islamic Relief",
+   "date": "2023-06-14",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-098.txt"
+  },
+  {
+   "report_id": "SR-099",
+   "source": "WaterAid",
+   "date": "2022-09-02",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-099.txt"
+  },
+  {
+   "report_id": "SR-100",
+   "source": "USAID",
+   "date": "2022-09-05",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-100.txt"
+  },
+  {
+   "report_id": "SR-101",
+   "source": "Islamic Relief",
+   "date": "2022-09-09",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-101.txt"
+  },
+  {
+   "report_id": "SR-102",
+   "source": "UNICEF",
+   "date": "2022-09-09",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-102.txt"
+  },
+  {
+   "report_id": "SR-103",
+   "source": "UNICEF",
+   "date": "2022-09-20",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-103.txt"
+  },
+  {
+   "report_id": "SR-104",
+   "source": "Govt. Pakistan",
+   "date": "2022-09-20",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-104.txt"
+  },
+  {
+   "report_id": "SR-105",
+   "source": "OCHA",
+   "date": "2022-10-15",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-105.txt"
+  },
+  {
+   "report_id": "SR-106",
+   "source": "UNICEF",
+   "date": "2022-11-01",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-106.txt"
+  },
+  {
+   "report_id": "SR-107",
+   "source": "Govt. UK",
+   "date": "2023-01-09",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-107.txt"
+  },
+  {
+   "report_id": "SR-108",
+   "source": "UNICEF",
+   "date": "2023-03-21",
+   "text_url": "https://raw.githubusercontent.com/jobic10/pk-floods-2022-response-corpus/main/corpus/SR-108.txt"
+  }
+ ]
+}

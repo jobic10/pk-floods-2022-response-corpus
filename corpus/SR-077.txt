@@ -1,0 +1,199 @@
+PAKISTAN
+Protection Analysis Update
+October 2022
+
+ This Protection Analysis Update has been prepared by
+ the Protection Sector Pakistan in collaboration with
+ the GBV Child Protection Sub-sectors.
+ This report has been developed through a desk review of data and
+ reports from various sources including Pakistan Protection Sector
+ 1. INTRODUCTION member monitoring reports, the Multi-sectoral Rapid Needs
+ Assessments (MSRNA) and other secondary sources. Through this
+Unprecedented torrential rains in Pakistan starting in June 2022 analysis, key protection risks are identified to inform humanitarian
+triggered one of the worst floods in decades in the country. response planning led by the Government of the Pakistan (GoP),
+Meteorological organizations reported that nationwide rainfall prioritize protection interventions, identify areas of intervention for
+during the 2022 monsoon season is 2.87 times higher than the strengthening mainstreaming efforts and guide advocacy. It is noted
+national 30-year average.1 It is estimated that over 33 million people, that operational constraints have impacted data collection required
+around 15% of the total population, have been affected by floods, for gathering information among humanitarian actors and local
+causing human and livestock casualties. Authorities report that more authorities. Verification of displacement figures in particular is
+than 1,600 people have died and 12,865 have been injured since mid- challenging given access constraints in the flooded affected areas of
+June 2022, including 579 children killed and over 4,000 children the country.
+injured.2 There has been widespread destruction of homes, with
+more than 2 million homes damaged or destroyed, and 2. CONTEXT
+infrastructure, including roads, health clinics and schools. More than
+7.9 million people have become internally displaced persons (IDPs), The Pakistan Protection Sector has used a severity scale methodology
+of whom nearly 600,000 have been living in relief camps and millions to calculate the number of People in Need for protection services as
+living in thousands of other makeshift temporary sites.3 a result of the floods. The severity scale is a measuring tool to score
+ and identify the geographical areas most affected by the crisis. The
+In light of the above, the purpose of the first Protection Analysis severity ranking used by the Protection Sector is the same as the JIAF
+Update (PAU) is to: Inter-sectoral severity scale (from level 1 up to 5 as the most critical).
+ (1) Present the methodology for determining People in Need (PiN) Indicators included: whether the government has declared an
+ and prioritisation of districts for protection interventions based emergency in the district, the percentage of population potentially
+ on the Global Protection Cluster Severity Score methodology; exposed, the number of damaged houses, percentage of population
+ (2) Prioritise protection risks identified through the Multi-Sectoral displaced, the consolidation of pre-existing district level child
+ Rapid Needs Assessments (MSRNAs) and informed by the protection and GBV data, and the IPC alert analysis. In addition to
+ Protection Analytical Framework (PAF) developed by the Global this, consideration was given to government-prioritised districts,
+ Protection Cluster which aims to track a standardised set of districts measuring Severity level 3 and above were included in the
+ protection risks across emergencies; and calculation of the Protection Sector PIN. As such, the Pakistan
+ (3) Propose recommendations to address the prioritised protection Protection Sector estimates that 13.5 million people are in need of
+ risks. protection in Pakistan, of which 54% are children.
+
+1 The National Disaster Management Authority (NDMA): Monsoon 2022 Daily Situation Report, 3 Revised 2022 Floods Response Plan Pakistan, issued 4 October:
+dated 2nd Oct 2022 https://reliefweb.int/report/pakistan/revised-pakistan-2022-floods-response-plan-01-sep-
+2 2022-31-may-2023-issued-04-oct-2022
+ The National Disaster Management Authority (NDMA): latest Monsoon 2022 Daily Situation
+Reports, dated 2nd Oct 2022 (www.ndma.gov.pk)
+ 2
+ Severity Scale of the covered geographical area People in Need (PiN)
+
+ Adults Children
+ Men Women Boys Girls
+
+ 3,098,152 3,098,152 4,175,770 3,098,152
+ Total PiN: 13,470,225
+
+ GBV People in Need (PiN)
+ Adults Children
+ Men Women Boys Girls
+
+ 874,109 3,989,977 251,456 712,496
+ Total PiN: 5,828,037
+
+ CP People in Need (PiN)
+ Adults Children
+The 15 districts have been classified in the highest category of Men Women Boys Girls
+severity 5 are: Kashmore, Shikarpur, Jacobabad, Kambar Shahdad
+Kot, Larkana, Dadu, Naushahro Feroze, Shaheed Benazir Abad,
+Jamshoro, Thatta, Sujawal, Mirpur Khas, Umer Kot in Sindh Province
+ 2,284,200 2,284,200 2,030,400 1,945,800
+and D.I Khan in Khyber Pakthunkwa. The 9 districts that have been Total PiN: 8,544,600
+classified as severity 4 are: Gwadar, Harnai, Kharan, Killa Abdullah,
+Nushki, and Panjgur in Balochistan, Tank in Khyber Pakhtunkhwa, and
+Badin, Sanghar in Sindh.
+
+ 3
+ 3. PRIORITY PROTECTION RISKS Protection risk 1: Forced Displacement
+ Approximately 7.9 million people have been estimated to have been
+ displaced as a result of the flooding. The displacement ratio was
+ Gender-based Theft, destruction significantly higher in Sindh where over 40% of the affected
+ violence (GBV) & of personal population has been displaced.6 The districts which were reported to
+ Forced have the highest proportion of those displaced include Dadu,
+ Access to GBV property and loss
+ Displacement Jamshoro, Kambar Shahdadkot, Nowshero Feroze, Sanghar and
+ services of civil
+ documentation Shaheed Benazirabad.
+
+ Persons living with pre-existing vulnerabilities face higher risks in
+ Harmful coping disasters and in situations of displacement. Persons living with
+ Psychological mechanisms for disabilities are disproportionately more likely to be left behind in
+ Distress children emergency responses and to fail to benefit from humanitarian
+ services due to a range of environmental, physical and social barriers.
+ According to the ADDTF, approximately 5 million persons living with
+Multi-Sectoral Rapid Needs Assessments (MSRNA) were conducted disabilities have been affected by the floods as well as 2 million
+utilizing key information interview (KIIs) methodology to advise elderly people aged above 60 years.7 In addition, transgender
+programming and strategy for humanitarian actors and government individuals frequently encounter barriers accessing health services,
+in a quickly changing environment. The first MSRNA was conducted including mental health and psychosocial support (MHPSS) services,
+in Baluchistan in August 20224 and was further rolled out in Sindh, as well as services that are respectful of their identities and
+Punjab and Khyber Pakhtunkhwa in October 2022.5 According to the appropriate for their health needs.
+findings on the MSRNAs informed by the Global Protection Cluster
+Protection Analytical Framework (PAF), as well as field reporting and
+assessments conducted, the prioritized Protection Risks are
+identified as:
+ • Forced Displacement
+ • Gender-based violence (GBV) and access to GBV services
+ • Theft, destruction of personal property and loss of civil
+ documentation
+ • Psychological distress
+ • Harmful coping mechanisms for children
+
+4 6 2022 Multi-Sector Rapid Needs Assessment September 2022
+ https://reliefweb.int/report/pakistan/rapid-need-assessment-flood-emergency-balochistan-
+ 7 Findings from the survey with humanitarian actors on the inclusion of older people and
+and-kp-aug-2022
+5 https://reliefweb.int/report/pakistan/pakistan-2022-multi-sector-rapid-needs-assessment- persons with disabilities in the flood response, Age, Disability and Diversity Task Force, October
+flood-affected-areas-khyber-pakhtunkhwa-punjab-and-sindh-september-2022 2022, pages 2-3
+ 4
+In districts with a high proportion of displacement, the key protection In districts with a high proportion of displacement, the specific
+risks that were reported by key informants include the below. concerns affecting women and girls reported by key informants
+ include the below.
+
+ Most reported risks affecting women and
+ girls in districts with high displacement
+ Lack of information pertaining to…
+
+ Women and girls are not consulted…
+
+ Priority for aid distribution given to…
+
+ Increase in child marriages
+
+ House/dwelling is insecure/has no…
+
+ Not enough privacy at home
+
+ Unable to access services/resources
+
+ Trafficking
+
+ Being asked to marry by their…
+
+ Security risk in the place where you…
+
+ Risk of attack when moving within…
+
+ Risk of attack when travelling…
+
+ Violence in the home
+
+ Sexual Violence/abuse
+
+ No safe place in community
+
+ 0 50 100 150 200 250 300
+
+ Dadu Jamshoro
+ Kambar Shahdad Kot Naushahro Feroze
+ Sanghar Shaheed Benazir Abad
+
+ 5
+As the majority of the displaced and affected families reside outside Capacities to address the protection risk
+formal camps, many of them sleep on the roads, on open spaces or
+in makeshift accommodations without basic services, including MSRNA conducted in Sindh, Khyber Pakhtunkhwa and Punjab
+WASH facilities, and very limited privacy and security. This exposes measured perceived needs to enable those displaced to return home.
+them, children in particular, to physical risks and to unsafe and 34% of key informants stated that the key need is rehabilitation of
+unhealthy environments. Risks of animal bites (mainly from wild dogs homes in the area of origin, 26% indicated improved livelihood
+and snakes) rank high in problems described by key informants, in opportunities in the area of origin, 20% indicated improved access to
+addition to the potential spread of water and vector-borne diseases. basic services in the area of origin and 13% indicated improved safety
+ and security in the area of origin. Districts which indicated high needs
+According to 7% of the key informants, there were few children who for improvements to access to livelihoods and basic services include
+were not living with their parents (neither father nor mother) or usual Badin, Jacobabad, Jamshoro, Kambar Shahdadkot and Nawshero
+caregivers because of floods. Out of those key informants, two-thirds Feroze in Sindh province.
+reported that most children separated from their usual caregivers
+were being cared for in kinship/extended family care arrangements, In a recent development, the GoP has announced plans to relocate
+10% mentioned neighbors, 7% reported community members and IDPs from various small spontaneous sites to the larger “tent city”
+8% child-headed households. settlements established by the GoP in the early weeks of the
+ response. More information on this relocation process, the location
+ of all of these “tent cities” and the protection concerns therein is
+ % of KIs responding there are girls/boys being sought. Meanwhile, in some areas, it is reported that some IDPs
+ have begun returning to their home areas. More information on
+ not living with their parents (top10)
+ return movements, locations, and protection concerns in areas of
+ 0% 5% 10% 15% 20% 25% return is required.
+ DADU
+ KAMBAR SHAHDAD KOT
+ MATIARI
+ Protection risk 2: Gender-based Violence (GBV) & Access
+ RAJANPUR to GBV Services
+ TANK
+ JAMSHORO
+ Displacement resulting from damaged houses has a strong impact on
+ KOHISTAN UPPER women and girls in terms of privacy, safety and security, and access
+ SHIKARPUR to basic needs. The Pakistan Demographic and Health Survey (PDHS)
+ DERA GHAZI KHAN 2017-18 reflects that 34 percent of ever married women (age 15 to
+ MIRPUR KHAS 49) have experienced spousal physical, sexual, or emotional violence
+ with province-wise prevalence at 48% in Balochistan 43% in Khyber
+ Pakhtunkhwa, 18% in Sindh and 32% in Punjab. Women and girls are
+
+ 6
+considered to be the most at-risk across the affected provinces.8 number of out of school adolescents10 is expected, leaving them
+Evidence from global humanitarian crises confirm t

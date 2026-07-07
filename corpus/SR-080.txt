@@ -1,0 +1,235 @@
+Pakistan Education sector working group flood response performance monitoring dashboard
+ Power BI Desktop
+
+ (as of 31 March 2023)
+
+ 2M 700K 26K 1438 56 236K 33 48 40.6M 25.7M
+ # of PIN # of Targeted … Damaged schools # of TLCs # of district … # of beneficiarie… # lead agencies # of IPs Required fund … Received fund (…
+
+ # Beneficiaries reached by lead agency Implementing partners by # of Implementing partners by province
+ Activity Category Sindh Khyber Pakhtunkhwa P…
+ UNICEF 176,033 
+ Save the Children 14,000  Training/mobilisation of School Management
+ Committee (SMC) members on PSS and safe
+ ACTED 7,454 reopening and functioning of schools
+ Idara-e-Taleem-o-Aagahi 6,753  Training of teachers on psychosocial support, mult 16
+ Muslim Hands 6,100 grade teaching and teaching in emergencies
+  Provision of winterization kits to children Balochistan
+ International Rescue Committee 3,836
+ DES Pakistan 3,500  Minor repairs to damaged schools
+ UNHCR 34 10 6
+ UNHCR 3,278
+ The Society for Community Strengthening and
+ Legal Rights Forum 2,750 Promotion of Education, Balochistan (SCSPEB) # of Implementing partners by district
+ SSYDO 2,530 Thardeep Rural Development Programme (TRDP)
+ CRS 2,025 School Education Department (SED) Balochistan
+ HOPE'87 1,908 Sarhad Rural Support Programme (SRSP)
+ PAGE 1,475 Pahel Pakistan
+ Bunyad Literacy Community Council 1,185 International Rescue Committee
+ ALIGHT Pakistan 452 Agency for Technical Cooperation and Development
+ (ACTED)
+ Sindh Rural Partners Organization 404
+  Establishment ofTransitional School Shelters (TSS)
+ Insan Dost Social Organization 400
+ Taraqee Foundation (TF)
+Management & Development Foundati… 292
+ School Education Department (SED) Balochistan
+Sindh Education & Literacy Department 270
+ Legal Rights Forum (LRF)
+ Jaggarta Social Welfare Organization 218 Idara-e-Taleem-o-Aagahi (ITA)
+ Islamic Relief Pakistan 200
+  Establishment of TLCs and alternate learning
+ UNDP 200 modalities
+ Nishat Welfare Organization 120  Establishment of prefabricated structures /
+ Transitional School Shelters (TSS) in locations with
+Centre for Sustainable Development S… 100
+ fully damaged schools
+ Penny Appeal Pakistan 100
+  Distribution of teaching and learning materials and # of IPs 1 2 3 4 5 6 7 8
+ dignit kits
+ # of beneficiaries reached by Province Power BI Desktop %
+ Age -gender disaggregate # of Beneficiaries reached trend
+Sindh Punjab 236K
+ Women (18-59 Yrs)
+ 3%
+ 214K 215K
+ Men (18-59 Yrs)
+
+ sum of Beneficiaries
+ 3% 203K
+ 200K
+
+ Girls… Boy… 172K
+113,590 41% 53%
+ 153K
+Balochistan 31,652
+ 150K 139K
+ Khyber…
+
+ 124K
+76,696 13,759 Dec 2022 Jan 2023 Feb 2023 Mar 2023 Apr 2023
+
+ # of beneficiaries reached by Districts Flood response plan activities indicators analysis (reached vs gap)
+ Sum of Gap Sum of # of beneficiaries reached
+
+ # of children benefitting from schools dewatered, cleaned and disinfected 94.2%
+ # of children enrolled in school following the results of the back to school … 99.6%
+ # of children receiving school supplies 21.0% 79.0%
+ # of children benefitting from schools rehabilitated 96.2%
+ # of children benefiting from winterization kits distributed 8.1% 91.9%
+ # of children enrolled in TLCs and alternate learning modalities 72.0% 28.0%
+ # of children benefited from School feeding program 100.0%
+ # of SMC members trained on PSS and safe reopening and functioning o… 23.8% 76.2%
+ # of teachers trained on PSS, multi-grade teaching and teaching in emerg… 95.3%
+ # of children benefitting from prefabricated structures 22.4% 77.6%
+ # of schools received school supplies 9.7% 90.3%
+ # schools dewatered, cleaned and disinfected 95.3%
+ # of TLCs established 28.4% 71.6%
+ # of schools rehabilitated 97.1%
+ # of Transitional School Structures (TSS) constructed 9.9% 90.1%
+Fully damaged schools Damaged schools by School Power BI Desktop by district
+ dewatering # of Children enrolled by established TSSs
+ Province
+ Dewatering school # of Children benefited TSS established # of Children enrolled
+ 19,808 2K
+
+ # of Children enroll…
+ Dewatering sc… # of Children b…
+ TSS established
+ 11,366 40
+ 20K 20
+
+0K 23K 20 1K
+ 10
+Total Partially damaged
+ 2,859 2,096 0K
+ 1,046
+
+ Sohbatpur Jaffarabad D. I. Khan Peshawar
+ Lasbela
+ Nasirabad
+ Kohat
+
+ Dera Gha…
+ Rajanpur
+ Killa Abd… Nowshera
+ Sibi
+ 0K
+ d la r d si a ur
+ nd
+ h an
+ nj
+ ab … ba sbe tpu raba ag ett rp
+ Si ist nk
+ sira a M u a
+ h Pu tu La hb affa al Q ik
+ lo
+ c kh Na So J Jh Sh
+ Ba Pa
+ 14,443 Khyb
+ er
+
+0K 29K # of Children enrolled by established TLCs
+ Sum of Fully Damaged Sum of Total Partiall…
+ # of TLCs established # of Children enrolled
+ Total Damaged schools (partial and fully + 150 20K
+ damaged by districts
+
+ # of TLCs established # of Children enrolled
+ 15K
+ 100
+
+ 10K
+
+ 50
+ 5K
+
+ 0K
+
+ Umer Kot Sohbatpur
+
+ Naushahro Feroze
+ Kachhi
+ Jamshoro
+ Killa Saifullah
+ Pishin
+ Jaffarabad Hyderabad
+ Sanghar Lasbela
+ Nasirabad
+ Khuzdar
+
+ Shaheed Benazi…
+ Jhal Magsi
+ Thatta
+ Rajanpur Kashmore
+ Nushki
+ Shikarpur
+
+ Kambar Shahda…
+ Swat Sibi
+
+ Killa Abdullah
+ Jacobabad
+ Matiari
+ Khairpur
+ Dadu
+ Larkana
+ Mirpur Khas
+ Dera Ghazi Khan
+ Ghotki Quetta
+ Power BI Desktop
+Organization  Donors donation amount in USD (25.7M) Received amount in USD (25.7M)
+  Select all
+ Multiple donors 6,887,423.0 UNICEF $10,242,083
+  ACTED Donor
+ FCDO 5,294,574.0 RSPN Alight HQ
+ $4,171,950
+  Alight Pakistan
+ ECW FER 5,000,000.0
+ UNHCR BPRM
+  CDN Warah $4,115,226
+ Dutch MFA 4,115,226.0 CRS Private funds
+  Concern Worlw… ACTED $2,775,000
+ DEC 1,350,000.0 DEC
+  CRS Save the … $2,000,000
+ ECHO 1,248,700.0
+ Dutch MFA
+  HOPE'87
+ ITA $1,200,000 ECHO
+ CRS Private funds 355,471.0
+  IDEA
+ CRS $355,471 ECHO and ADC
+ HKDRF 350,000.0
+  IRC ECW FER
+ Hum Fund 300,000.0
+ IRC $269,040
+  Islamic Relief FCDO
+ BPRM 158,956.0 Concern … $158,956
+  ITA Global Giving
+  PAGE MALALA- Fund 150,000.0 Alight Pak… $114,586 HKDRF
+  Penny Appeal Alight HQ 114,586.0 PAGE $111,881 Hum Fund
+
+  Relief Internati… IDRF 111,881.0 IDEA $58,614
+ IDRF
+
+  RSPN META 100,000.0 Islamic Relief UK
+ Relief Inte… $50,000
+  Save the Children UNESCO 58,614.0 Japan Platform (JPF)
+ SVA $34,351
+  SVA MALALA- Fund
+ Global Giving 50,000.0
+ Islamic Re… $25,000 META
+  UNHCR Japan Platform (JPF) 34,351.0
+ VSO $22,624 Multiple donors
+  UNICEF Islamic Relief UK 25,000.0
+ Penny Appeal UK
+   ECHO HOPE'87 $22,437
+ ECHO and ADC 22,437.0
+ Sindh Education Fou…
+   ECW FER Penny Appeal UK 4,000.0 Penny Ap… $4,000
+ UNESCO
+   Multiple don… Sindh Education F… 3,100.0 CDN Warah $3,100
+  VSO
+
+ If you have any feedback on education sector working group dashboard please reach out the sector working group via email eullah@unicef.org or tgebrewold@unicef.org
+ Data source: the Education Sector Working Group as of March 31, 2023
